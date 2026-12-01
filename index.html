@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CRM Compare</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="application-name" content="CRM Compare"><meta name="apple-mobile-web-app-title" content="CRM"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
-<link rel="preload" href="data/core.json?v=3af254f4" as="fetch" crossorigin>
+<link rel="preload" href="data/core.json?v=a60af4a6" as="fetch" crossorigin>
 <style>
 :root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-header{background:#111827;color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:relative}
-header h1{font-size:18px;margin:0}.pass{font-size:11px;color:#9aa3b2;margin-right:auto}select,input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+header{background:#111827;color:#fff}
+header h1{font-size:18px;margin:0}.pass{font-size:11px;color:#9aa3b2}select,input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px}
 label.tg{display:flex;gap:6px;align-items:center;cursor:pointer}nav.tabs{display:flex;gap:4px}nav.tabs button{font:inherit;border:0;border-radius:8px;padding:8px 14px;background:#1f2937;color:#cbd5e1;cursor:pointer}nav.tabs button.on{background:var(--acc);color:#fff}
 .gs{position:relative;flex:1 1 240px;max-width:380px}.gs input{width:100%}.gs .list{color:var(--ink)}
 main{padding:14px;max-width:1400px;margin:auto}.wrap{overflow-x:auto;background:var(--card);border-radius:12px;box-shadow:0 1px 3px #0001}
@@ -81,20 +81,83 @@ body.vstacked #hd th+th{border-left:0}body.vstacked #hd th:not(.attr){border-top
 #pwa-toast button{font:inherit;border:0;border-radius:8px;padding:6px 10px;cursor:pointer;background:#2563eb;color:#fff}
 #pwa-toast button.ghost{background:#1f2937;color:#cbd5e1}
 </style></head><body>
-<style>header{display:block!important;padding:0!important}header .hrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 20px}header .h1r{border-bottom:1px solid #1f2937;justify-content:space-between}header .brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}header .brand .pass{margin:0}header #gd{margin:0}header .h2r{padding-top:8px;padding-bottom:8px;justify-content:space-between}header .h2r nav.tabs{margin:0}header .h2r{justify-content:flex-start}header .h2r .cs{flex:1 1 auto;justify-content:flex-start;flex-wrap:nowrap}header .h2r nav.tabs{margin-left:auto!important}header .h2r .gs{flex:0 1 380px;min-width:220px}header .h3r{background:#0b1220;border-top:1px solid #1f2937;padding-top:8px;padding-bottom:8px}header .grp{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header .act{margin-left:auto}header .sep{width:1px;height:24px;background:#334155}header .hb{font:inherit;border:0;border-radius:8px;padding:8px 12px;background:#1f2937;color:#cbd5e1;cursor:pointer}header .hb.pri{background:#2563eb;color:#fff}header .tbar .grp>*{margin:0}
-body.rtab header .h3r,body.ntab header .h3r,body.rtab header #cat,body.ntab header #cat{display:none}
-.list div.lgd{cursor:default;pointer-events:none;background:#f3f4f6!important;color:#6b7280;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-top:1px solid #d1d5db;padding:5px 10px}
-@media(max-width:700px){header .hrow{padding:8px 10px}header .h2r nav.tabs{margin-left:0!important}header .h2r .cs{flex:1 1 100%;flex-wrap:wrap;justify-content:flex-start}header .h2r .gs{flex:1 1 100%;max-width:none;min-width:0}header .h2r #cat{flex:1 1 100%}header .sep{display:none}header .act{margin-left:0}}</style>
-<header><div class="hrow h1r"><div class="brand"><h1>Cardiac Rhythm Management</h1><span class="pass">Data pass 121 · updated 2026-12-01</span></div><details id="gd"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list"><li class="cur"><a href="https://jeffmcd83.github.io/crm-compare/" aria-current="page">Cardiac Rhythm Management</a></li><li><a href="https://jeffmcd83.github.io/coronary-compare/">Coronary Products and Accessories</a></li><li><a href="https://jeffmcd83.github.io/structural-compare/">Structural Heart (TAVI/TEER)</a></li><li><a href="https://jeffmcd83.github.io/ep-compare/">EP Ablation Catheter Comparison Guide</a></li><li><a href="https://jeffmcd83.github.io/endovascular-compare/">Endovascular Grafts (EVAR/TEVAR)</a></li></ul></details></div>
-<div class="hrow h2r"><div class="grp cs ctl"><select id="cat" class="ctl" aria-label="Category"></select><div class="gs ctl"><input id="gq" placeholder="Search all models (number or brand)…" autocomplete="off" aria-label="Search all models"><div class="list" id="gl"></div></div></div><nav class="tabs"><button id="tb1" class="on">Device Comparison</button><button id="tb2">Recalls</button><button id="tb3">Nomenclature Guide</button></nav></div>
-<div class="hrow h3r ctl tbar"><div class="grp"><select id="view" class="ctl" aria-label="View"><option value="table">Table view</option><option value="compact">Compact view</option><option value="stacked">Stacked view</option></select></div><span class="sep" aria-hidden="true"></span><div class="grp"><label class="tg ctl"><input type="checkbox" id="donly"> Differences only</label><label class="tg ctl"><input type="checkbox" id="sall"> Show all attributes</label><span id="dc" class="ctl" style="font-size:12px;color:#9aa3b2"></span></div><div class="grp act"><button id="share" class="ctl hb" type="button">Copy link</button><span class="ctl xg"><button id="xbtn" class="hb pri" type="button">Export slides</button><label class="tg" style="font-size:12px;color:#cbd5e1" title="Add a key-differences &amp; recalls slide"><input type="checkbox" id="x2" checked> + summary slide</label></span></div></div></header>
+
+<style id="gh-layout">
+:root{--gh-bg:#111827;--gh-bg2:#0b1220;--gh-line:#1f2937;--gh-ink:#fff;--gh-mut:#9aa3b2;--gh-acc:#2563eb;--gh-h:56px}
+.gh-top{position:static;z-index:60;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:8px 18px;background:var(--gh-bg);color:var(--gh-ink);min-height:var(--gh-h);overflow:visible}
+@media(min-width:721px){.gh-top{position:sticky;top:0;flex-wrap:nowrap}}
+.gh-brand{display:flex;align-items:baseline;gap:10px;min-width:0;flex:0 1 auto}
+.gh-brand h1{font-size:18px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gh-meta,.pass{font-size:11px;color:var(--gh-mut);white-space:nowrap}
+.gh-search{flex:1 1 280px;max-width:520px;margin:0 auto 0 8px;position:relative}.gh-search input{width:100%}
+.gh-guides,#gd{position:relative;margin-left:auto;flex:0 0 auto}
+.gh-guides summary,#gd summary{list-style:none;cursor:pointer;border-radius:8px;padding:7px 12px;background:var(--gh-line);color:#cbd5e1;white-space:nowrap}
+.gh-guides summary::-webkit-details-marker,#gd summary::-webkit-details-marker{display:none}
+.gh-guides[open] summary,#gd[open] summary{background:var(--gh-acc);color:#fff}
+.gh-guides ul,#gd ul{position:absolute;right:0;left:auto;top:calc(100% + 6px);z-index:70;width:max-content;min-width:240px;max-width:min(340px,calc(100vw - 16px));margin:0;padding:6px;list-style:none;background:var(--gh-bg);border:1px solid #374151;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4);overflow:auto;max-height:min(70vh,480px)}
+.gh-guides li,#gd li{padding:8px 10px;border-radius:6px;line-height:1.3}
+.gh-guides li a,#gd li a{color:#e5e7eb;text-decoration:none;display:block}
+.gh-guides li a:hover,#gd li a:hover{text-decoration:underline}
+.gh-guides li.cur,#gd li.cur{background:#1e3a8a}
+.gh-guides li.cur a,#gd li.cur a{color:#fff;font-weight:600}
+.gh-guides li.soon,#gd li.soon{color:#6b7280;cursor:default}
+.gh-guides li.soon small,#gd li.soon small{margin-left:6px;font-style:italic}
+header.gh{background:var(--gh-bg2);color:var(--gh-ink);display:block;padding:0}
+.gh-tabs{display:flex;gap:6px;padding:8px 18px 0;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.gh-tabs :is(a,button){white-space:nowrap;flex:0 0 auto;border:0;border-radius:8px;padding:8px 12px;background:var(--gh-line);color:#cbd5e1;text-decoration:none;font:inherit;cursor:pointer}
+.gh-tabs :is(a,button).on,.gh-tabs [aria-pressed=true],.gh-tabs [aria-current=page]{background:var(--gh-acc);color:#fff}
+.gh-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 18px}
+.gh-scope,.gh-display,.gh-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.gh-actions{margin-left:auto}
+.gh-tools label,.gh-display .tg{display:flex;gap:6px;align-items:center;cursor:pointer;color:#e5e7eb}
+#gl,.gs .list,.list{z-index:80}
+@media(min-width:721px){body.vcompact #mini{top:var(--gh-h)}}
+@media(min-width:768px){
+ body.vcompact thead th:not(.attr),body.vcompact td:not(.attr){padding:10px 14px;font-size:13px}
+ body.vcompact th.attr,body.vcompact td.attr{padding:10px 8px}
+}
+@media(max-width:720px){
+ .gh-brand{flex:1 1 0;flex-direction:column;gap:2px;align-items:flex-start}
+ .gh-brand h1{white-space:normal;font-size:17px;overflow:visible}
+ .gh-meta,.pass{white-space:normal}
+ .gh-guides,#gd{margin-left:0;display:inline-block;margin:0}
+ .gh-search{flex:1 1 100%;max-width:none;margin:0;order:3}
+ .gh-actions{margin-left:0}
+ .gh-tools{padding:8px}
+ .gh-top{padding:8px}
+ .gh-tabs{padding:8px 8px 0}
+ #gd ul,.gh-guides ul{left:auto;right:0;width:max-content;min-width:240px;max-width:min(340px,calc(100vw - 16px))}
+}
+body.rtab .gh-tools,body.ntab .gh-tools,body.rtab .gh-search,body.ntab .gh-search{display:none}
+</style>
+<div class="gh-top">
+ <div class="gh-brand"><h1>Cardiac Rhythm Management</h1><span class="pass gh-meta">Data pass 121 · updated 2026-12-01</span></div>
+ <div class="gh-search gs ctl"><input id="gq" placeholder="Search all models (number or brand)…" autocomplete="off" aria-label="Search all models"><div class="list" id="gl"></div></div>
+ <details id="gd" class="gh-guides"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list"><li class="cur"><a href="https://jeffmcd83.github.io/crm-compare/" aria-current="page">Cardiac Rhythm Management</a></li><li><a href="https://jeffmcd83.github.io/coronary-compare/">Coronary Products and Accessories</a></li><li><a href="https://jeffmcd83.github.io/structural-compare/">Structural Heart (TAVI/TEER)</a></li><li><a href="https://jeffmcd83.github.io/ep-compare/">EP Ablation Catheter Comparison Guide</a></li><li><a href="https://jeffmcd83.github.io/endovascular-compare/">Endovascular Grafts (EVAR/TEVAR)</a></li></ul></details>
+</div>
+<header class="gh">
+ <nav class="gh-tabs tabs" aria-label="Sections"><button id="tb1" class="on">Device Comparison</button><button id="tb2">Recalls</button><button id="tb3">Nomenclature Guide</button></nav>
+ <div class="gh-tools tbar ctl">
+  <div class="gh-scope"><select id="cat" class="ctl" aria-label="Category"></select></div>
+  <div class="gh-display">
+   <select id="view" class="ctl" aria-label="View"><option value="table">Table view</option><option value="compact">Compact view</option><option value="stacked">Stacked view</option></select>
+   <label class="tg ctl"><input type="checkbox" id="donly"> Differences only</label>
+   <label class="tg ctl"><input type="checkbox" id="sall"> Show all attributes</label>
+   <span id="dc" class="ctl" style="font-size:12px;color:#9aa3b2"></span>
+  </div>
+  <div class="gh-actions act">
+   <button id="share" class="ctl hb" type="button">Copy link</button>
+   <span class="ctl xg"><button id="xbtn" class="hb pri" type="button">Export slides</button><label class="tg" style="font-size:12px;color:#cbd5e1" title="Add a key-differences &amp; recalls slide"><input type="checkbox" id="x2" checked> + summary slide</label></span>
+  </div>
+ </div>
+</header>
 <main><div id="mini" aria-hidden="true"><div class="mi"></div></div><div id="dots" aria-label="Columns"></div><div class="wrap" id="cmp"><table><thead><tr id="hd"></tr></thead><tbody id="bd"><tr><td class="ld">Loading…</td></tr></tbody></table></div>
 <section id="rec"><h2 style="margin:6px 0">FDA recalls &amp; advisories — Big Four CRM</h2><div id="recbody" class="ld">Loading recalls…</div></section>
 <section id="nom"><div id="nombody" class="ld">Loading nomenclature guide…</div></section></main>
 <footer><div id="ft"></div><details style="text-align:left;max-width:900px;margin:10px auto"><summary>Which rows are hidden as "not applicable"?</summary><p>Rows are hidden only by device definition, never because a value is blank. A row is hidden only when it is not applicable to <i>every</i> selected model and none of them has a value in it; if any selected model has a value, the row is shown. Tick "Show all attributes" to see every row. Hidden rows are not counted as differences.</p><ul><li><b>Pacemaker, CRT-P, Leadless:</b> Max energy, ATP during charging, SVT discrimination (shock-therapy only).</li><li><b>ICM:</b> Max energy, connector ports, NBG/NBD code, CRT optimization, multipoint LV, LV quadripolar, pacing algorithms, capture management, rate-response sensor, ATP during charging, SVT discrimination.</li><li><b>Single-chamber (ICD single chamber incl. DX, single-chamber pacemakers, leadless, S-ICD/EV-ICD):</b> CRT optimization, multipoint LV pacing, LV quadripolar.</li><li><b>S-ICD/EV-ICD:</b> rate-response sensor (no rate-responsive bradycardia pacing). Other pacing rows are kept because EV-ICD provides ATP/pause-prevention pacing.</li><li><b>S-ICD only:</b> ATP during charging and capture management (S-ICD delivers no ATP or bradycardia pacing beyond post-shock pacing). EV-ICD keeps these rows.</li><li>Noise/oversensing algorithms are never hidden (pacemakers have noise reversion too). Leads are never hidden.</li></ul></details></footer><div id="pwa-toast" hidden role="status"></div><div id="pop" role="dialog"></div><div id="fdbg"></div><aside id="fd" role="dialog" aria-label="Model family" aria-hidden="true"><div id="fdh"><b id="fdt">Family</b><button id="fdx" type="button">Close ✕</button></div><div id="fdb"></div></aside>
 <script>
 document.addEventListener('click',e=>{const g=document.getElementById('gd');if(g&&g.open&&!g.contains(e.target))g.open=false});document.addEventListener('keydown',e=>{const g=document.getElementById('gd');if(e.key==='Escape'&&g&&g.open)g.open=false});
-const VER='3af254f4',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
+const VER='a60af4a6',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
 const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const val=(r,k)=>{const v=r[k];return v==null||String(v).trim()===''||/^null$/i.test(String(v).trim())?null:String(v).trim()};
 const lab=r=>(r.brand_name||'')+' — '+r.model_number,key=r=>r.manufacturer+'|'+r.model_number;
@@ -276,7 +339,7 @@ get('data/core.json').then(d=>{D=d;
  $('#fdx').onclick=famClose;$('#fdbg').onclick=famClose;document.addEventListener('keydown',e=>{if(e.key==='Escape')famClose()});
  $('#xbtn').onclick=exportSlides;$('#x2').checked=localStorage.getItem('crm-x2')!=='0';$('#x2').onchange=()=>localStorage.setItem('crm-x2',$('#x2').checked?'1':'0');
  $('#share').onclick=()=>{setHash();(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(()=>{$('#share').textContent='Copied ✓';setTimeout(()=>$('#share').textContent='Copy link',1500)},()=>prompt('Copy this link',location.href))};
- const m=D.meta;$('#ft').innerHTML=`v1.8.25 · Dataset pass ${esc(m.pass)} · ${m.gens} generators · ${m.leads} leads · ${m.progs} programmers · built ${esc(m.built)}<br>Values verified from FDA (GUDID/PMA) and OEM manual sources. A blank (—) means not verified, not absent. ⓘ = recorded source. Longevity scenarios ${m.ls_rows} rows · Recalls ${m.rc} FDA records · ${m.ad} advisories.`;
+ const m=D.meta;$('#ft').innerHTML=`v1.8.26 · Dataset pass ${esc(m.pass)} · ${m.gens} generators · ${m.leads} leads · ${m.progs} programmers · built ${esc(m.built)}<br>Values verified from FDA (GUDID/PMA) and OEM manual sources. A blank (—) means not verified, not absent. ⓘ = recorded source. Longevity scenarios ${m.ls_rows} rows · Recalls ${m.rc} FDA records · ${m.ad} advisories.`;
  view=innerWidth<600?'compact':'table';applyView();$('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};$('#cmp').addEventListener('scroll',dotSync,{passive:true});
  const h=fromHash();if(h==='nomen'){setCat(false);tab('nom')}else if(h==='recalls'){setCat(false);tab(true)}else if(!h)setCat(false);
  window.__ready=performance.now();document.body.dataset.ready='1'}).catch(e=>{$('#bd').innerHTML=`<tr><td class="ld">Could not load data (${esc(e.message)}). Check your connection and reload.</td></tr>`});
