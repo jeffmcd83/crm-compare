@@ -1,5 +1,5 @@
-const P='crm-root-',C="crm-root-v1.8.27-b0650feb";
-const PRE=["./","./index.html","./manifest.webmanifest","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512-maskable.png","./icons/icon-512.png","./data/core.json?v=b0650feb","./data/ls-medtronic.json?v=b0650feb","./data/ls-abbott.json?v=b0650feb","./data/ls-boston-scientific.json?v=b0650feb","./data/ls-biotronik.json?v=b0650feb","./data/nomen.json?v=b0650feb","./data/recalls.json?v=b0650feb","./vendor/pptxgen.bundle.js?v=b0650feb"];
+const P='crm-root-',C="crm-root-v1.8.28-7f55a143";
+const PRE=["./","./index.html","./manifest.webmanifest","./favicon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512-maskable.png","./icons/icon-512.png","./data/core.json?v=7f55a143","./data/ls-medtronic.json?v=7f55a143","./data/ls-abbott.json?v=7f55a143","./data/ls-boston-scientific.json?v=7f55a143","./data/ls-biotronik.json?v=7f55a143","./data/nomen.json?v=7f55a143","./data/recalls.json?v=7f55a143","./vendor/pptxgen.bundle.js?v=7f55a143"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>(x.startsWith(P)&&x!==C)||x.startsWith('crm-v11-')).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('message',e=>{if(e.data==='skipWaiting'||(e.data&&e.data.type==='skipWaiting'))self.skipWaiting()});
