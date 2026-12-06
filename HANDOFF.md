@@ -4,7 +4,7 @@ Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
 - **Build:** `python3 /workspace/crm-specs/app/build_app.py --out root` (and `--out preview`) writes `index.html`, `data/`, `sw.js`, `manifest.webmanifest` into this repo (`/workspace/crm-compare-site`).
-- **Hosting:** Cloudflare Workers & Pages at https://cardiocrossreference.com (custom domain). Each push to `main` auto-deploys. The site is static files only — it keeps working if the bot's computer is down. Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` — never github.io.
+- **Hosting:** Cloudflare Workers & Pages at https://cardiocrossreference.com (custom domain). Each push to `main` auto-deploys. The site is static files only — it keeps working if the bot's computer is down. Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` (short slugs: ep, ci, sh, evar) — never github.io or the long subdomain names (coronary, structural, endovascular).
 - **Offline:** `sw.js` (network-first, cache fallback; cache name changes each release) + `manifest.webmanifest` (installable to home screen).
 
 ## Data rules
