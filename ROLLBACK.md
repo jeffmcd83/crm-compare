@@ -10,7 +10,7 @@ git add -A && git commit -qm "Rollback to stable" && git push -q
 ```
 Without the box: on GitHub, open the repo → Tags → `stable` → browse files; or `git revert` the bad commit from any clone. Older per-version one-liners: `/workspace/crm-specs/app/ROLLBACK.md`.
 
-Verify: open https://jeffmcd83.github.io/crm-compare/ (refresh once), check the version/pass label in the header.
+Verify: open https://cardiocrossreference.com (refresh once), check the version/pass label in the header.
 
 ---
 

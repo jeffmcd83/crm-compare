@@ -1,8 +1,8 @@
 {
  "name": "CRM Compare",
  "short_name": "CRM",
- "start_url": "/crm-compare/preview/",
- "scope": "/crm-compare/preview/",
+ "start_url": "/preview/",
+ "scope": "/preview/",
  "display": "standalone",
  "background_color": "#111827",
  "theme_color": "#111827",

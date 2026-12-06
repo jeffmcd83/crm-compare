@@ -1,10 +1,10 @@
 # HANDOFF — Cardiac Rhythm Management (CRM) guide
-Live: https://jeffmcd83.github.io/crm-compare/  ·  Written 2026-10-14
+Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
 - **Build:** `python3 /workspace/crm-specs/app/build_app.py --out root` (and `--out preview`) writes `index.html`, `data/`, `sw.js`, `manifest.webmanifest` into this repo (`/workspace/crm-compare-site`).
-- **Hosting:** GitHub Pages, branch `main`, folder `/`. The site is static files only — it keeps working if the bot's computer is down.
+- **Hosting:** Cloudflare Workers & Pages at https://cardiocrossreference.com (custom domain). Each push to `main` auto-deploys. The site is static files only — it keeps working if the bot's computer is down. Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` — never github.io.
 - **Offline:** `sw.js` (network-first, cache fallback; cache name changes each release) + `manifest.webmanifest` (installable to home screen).
 
 ## Data rules
@@ -22,7 +22,7 @@ See ROLLBACK.md. Tag `stable` = last known-good live state (2026-10-14).
 Off-box backup of working files (CSVs, scripts, logs, STANDING_DECISIONS, PDF manifest): private repo `jeffmcd83/device-guides-backup`, refreshed by `bash /workspace/backup_guides.sh`.
 
 ## If the bot is gone
-The site keeps serving as-is from GitHub Pages. To maintain: clone this repo, restore working files from the backup repo into `/workspace/`, run the build + gate commands above (needs Python 3, openpyxl, playwright + Chrome).
+The site keeps serving as-is from Cloudflare. To maintain: clone this repo, restore working files from the backup repo into `/workspace/`, run the build + gate commands above (needs Python 3, openpyxl, playwright + Chrome).
 
 ## Device photos (2026-11-20 / scrubbed 2026-11-25) — built, NOT live; all vendors withheld on terms
 - Wiring only is in this repo (preview template). build_v11 adds rows[]._im + core.im and copies/precaches img/ only when the template contains `data-img-on` (app/template_img.html). app/PREVIEW_TPL (= template_img.html) makes preview builds (incl. deploy_pass/daily routine) use it; root still uses template_v12.html.
