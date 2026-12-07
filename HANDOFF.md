@@ -1,7 +1,7 @@
 # HANDOFF — Cardiac Rhythm Management (CRM) guide
 Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
-Latest data pass: **124** (v1.8.31, 2026-12-07) — 79 verified NULL feature cells filled from official Medtronic library manuals; see `/workspace/crm-specs/sources/pass124/FILL_LOG.md`. Prior: pass 123 / v1.8.30 (da6de3c).
+Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
 
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
@@ -11,6 +11,8 @@ Latest data pass: **124** (v1.8.31, 2026-12-07) — 79 verified NULL feature cel
 
 ## Data rules
 Verified sources only, naming the exact model/catalog number; every value links to its source; blanks stay blank; conflicts are logged, never overwritten. International-only models stay blank unless verified from an official manufacturer source; third-party mirrors (e.g., silo.tips) are not acceptable (Jeff, 2026-11-18). Jeff is fine with legacy/older models having some blanks (Jeff, 2026-11-20); routines should not keep re-searching blanks on legacy models. See STANDING_DECISIONS.md.
+
+**OUS vs US sources (all vendors, Jeff 2026-12-07):** An OUS-only source (an OUS manual or sheet, a sheet footed "approved for OUS only", or an OUS-region library edition) may fill cells only on devices sold outside the US. Every cell on a US-marketed or dual-market device must come from a US source (US manual edition, US product page, or FDA). Do not use a GB/CA/DE or EU/India edition on a US row, even if the same wording appears, unless you also have a US citation. Dual-market devices (FDA name "OUS/US" or "GLOB", or a US PMA that lists the exact model) follow the US-source rule.
 
 ## How it's updated (deploy safety)
 - **Data pass deploy:** `/workspace/crm-specs/sources/deploy_pass.sh N TAG "message"` — rebuilds, serves locally, runs `app/test_v11.py`; any failure/crash/server-not-ready => exit 1, nothing committed or pushed.

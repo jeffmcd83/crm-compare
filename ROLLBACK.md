@@ -14,6 +14,18 @@ Verify: open https://cardiocrossreference.com (refresh once), check the version/
 
 ---
 
+## Latest release: v1.8.32 (Data pass 125) → previous v1.8.31 (4976db1)
+
+```bash
+cd /workspace/crm-compare-site
+git checkout 4976db1 -- index.html data sw.js preview manifest.webmanifest HANDOFF.md ROLLBACK.md
+sed -i "s/const P='crm-root-',C=P+'/const P='crm-root-',C=P+'rb-/" sw.js
+git add -A && git commit -qm "Rollback to v1.8.31 (4976db1)" && git push -q
+```
+Pass 125 applied the all-vendor OUS-source rule (14 reverts, 20 US re-cites). Re-promote with `git checkout v1.8.32 -- index.html data sw.js preview manifest.webmanifest`.
+
+---
+
 ## Latest release: v1.8.31 (Data pass 124) → previous v1.8.30 (da6de3c)
 
 ```bash
