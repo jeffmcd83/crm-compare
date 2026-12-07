@@ -14,6 +14,18 @@ Verify: open https://cardiocrossreference.com (refresh once), check the version/
 
 ---
 
+## Latest release: v1.8.31 (Data pass 124) → previous v1.8.30 (da6de3c)
+
+```bash
+cd /workspace/crm-compare-site
+git checkout da6de3c -- index.html data sw.js preview manifest.webmanifest HANDOFF.md ROLLBACK.md
+sed -i "s/const P='crm-root-',C=P+'/const P='crm-root-',C=P+'rb-/" sw.js
+git add -A && git commit -qm "Rollback to v1.8.30 (da6de3c)" && git push -q
+```
+Pass 124 changed data only (79 NULL feature cells, all Medtronic); re-promote with `git checkout v1.8.31 -- index.html data sw.js preview manifest.webmanifest`.
+
+---
+
 ## Earlier version-by-version notes
 
 # Rollback v1.4 → v1.3 (current)

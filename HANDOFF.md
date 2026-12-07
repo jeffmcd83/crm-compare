@@ -1,6 +1,8 @@
 # HANDOFF — Cardiac Rhythm Management (CRM) guide
 Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
+Latest data pass: **124** (v1.8.31, 2026-12-07) — 79 verified NULL feature cells filled from official Medtronic library manuals; see `/workspace/crm-specs/sources/pass124/FILL_LOG.md`. Prior: pass 123 / v1.8.30 (da6de3c).
+
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
 - **Build:** `python3 /workspace/crm-specs/app/build_app.py --out root` (and `--out preview`) writes `index.html`, `data/`, `sw.js`, `manifest.webmanifest` into this repo (`/workspace/crm-compare-site`).
