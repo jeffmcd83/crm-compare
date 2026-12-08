@@ -9,6 +9,15 @@ Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 
 - **Hosting:** Cloudflare Workers & Pages at https://cardiocrossreference.com (custom domain). Each push to `main` auto-deploys. The site is static files only — it keeps working if the bot's computer is down. Cross-guide links always use the cardiocrossreference.com URLs in `/workspace/guides.json` (short slugs: ep, ci, sh, evar) — never github.io or the long subdomain names (coronary, structural, endovascular).
 - **Offline:** `sw.js` (network-first, cache fallback; cache name changes each release) + `manifest.webmanifest` (installable to home screen).
 
+## Export slides feature flag (v1.8.33, Jeff 2026-12-07)
+Jeff: "Remove export slides option for now but keep option for me to turn back on in future".
+- **State:** `exportSlides: false`. The "Export slides" button and its "+ summary slide" checkbox are hidden on the live site and in preview. All export code (`exportSlides()`, `xLib()`, `vendor/pptxgen.bundle.js`) is kept unchanged. The button markup stays in the page with the `hidden` attribute; the CSS rule `.xg[hidden]{display:none!important}` is needed because `.xg{display:flex}` would otherwise override `hidden`. The click/checkbox handlers are only attached when the flag is true.
+- **To turn it back on:** change `const FEATURES={exportSlides:false};` to `const FEATURES={exportSlides:true};` in both templates:
+  - `/workspace/crm-specs/app/template_v12.html` line 164 (live root)
+  - `/workspace/crm-specs/app/template_img.html` line 165 (preview)
+  Then rebuild (`python3 /workspace/crm-specs/app/build_app.py --out root` and `--out preview`), bump the version, run `app/gate.sh`, commit and push. Do not edit only the built `index.html` in this repo: the next rebuild regenerates it from the templates.
+- The built copies carry the same line: `index.html` line 164 and `preview/index.html` line 165.
+
 ## Data rules
 Verified sources only, naming the exact model/catalog number; every value links to its source; blanks stay blank; conflicts are logged, never overwritten. International-only models stay blank unless verified from an official manufacturer source; third-party mirrors (e.g., silo.tips) are not acceptable (Jeff, 2026-11-18). Jeff is fine with legacy/older models having some blanks (Jeff, 2026-11-20); routines should not keep re-searching blanks on legacy models. See STANDING_DECISIONS.md.
 
