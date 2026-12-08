@@ -10,17 +10,27 @@ ABT-CDHFA300B-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,CDHFA300B,Entrant HF CRT-D
 ABT-CDVRA600Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CDVRA600Q,Neutrino NxT VR ICD,OUS,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-CDHFA600D-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,CDHFA600D,Neutrino NxT HF CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 ABT-CDHFA600B-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,CDHFA600B,Neutrino NxT HF CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
+ABT-CD1411-36Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1411-36Q,Ellipse VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1411-36Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1411-36Q,Ellipse VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1377-36QC-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1377-36QC,Ellipse VR ICD,OUS,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1377-36QC-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1377-36QC,Ellipse VR ICD,OUS,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1377-36C-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1377-36C,Ellipse VR ICD,OUS,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1377-36C-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1377-36C,Ellipse VR ICD,OUS,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1357-40Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1357-40Q,Fortify Assura VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1357-40Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1357-40Q,Fortify Assura VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1359-40QC-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1359-40QC,Fortify Assura VR ICD,OUS,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1359-40QC-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1359-40QC,Fortify Assura VR ICD,OUS,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1359-40C-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1359-40C,Fortify Assura VR ICD,OUS,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1359-40C-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1359-40C,Fortify Assura VR ICD,OUS,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-CD3357-40Q-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,CD3357-40Q,Unify Assura CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
+ABT-CD1275-36Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1275-36Q,Ellipse VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1275-36Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1275-36Q,Ellipse VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1275-36-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1275-36,Ellipse VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1275-36-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1275-36,Ellipse VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1411-36C-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1411-36C,Ellipse VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1411-36C-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1411-36C,Ellipse VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-CD1411-36-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1411-36,Ellipse VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1357-40C-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1357-40C,Fortify Assura VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1357-40C-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1357-40C,Fortify Assura VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-CD1257-40-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1257-40,Fortify Assura VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-CD3211-36-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,CD3211-36,Promote CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
@@ -39,14 +49,22 @@ ABT-3207-30-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,3207-30,Promote RF CRT-D,US,
 ABT-3107-36-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,3107-36,Promote CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 ABT-3107-30-multipoint_lv_pacing,Abbott,CRT-D,CRT-D,3107-30,Promote CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 ABT-CD1231-40-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1231-40,Fortify VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1231-40Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1231-40Q,Fortify VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1231-40Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1231-40Q,Fortify VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1257-40Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1257-40Q,Fortify Assura VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1257-40Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1257-40Q,Fortify Assura VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-CD1311-36-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1311-36,Ellipse VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1311-36Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1311-36Q,Ellipse VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1311-36Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1311-36Q,Ellipse VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1211-36-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1211-36,Current+ VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1211-36-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1211-36,Current+ VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1211-36Q-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1211-36Q,Current+ VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1211-36Q-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1211-36Q,Current+ VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-1107-36-hf_diagnostics,Abbott,ICD-VR,ICD-VR,1107-36,Current VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-1107-36-af_detection_therapy,Abbott,ICD-VR,ICD-VR,1107-36,Current VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1357-40QC-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1357-40QC,Fortify Assura VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1357-40QC-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1357-40QC,Fortify Assura VR,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
+ABT-CD1411-36QC-hf_diagnostics,Abbott,ICD-VR,ICD-VR,CD1411-36QC,Ellipse VR ICD,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 ABT-CD1411-36QC-af_detection_therapy,Abbott,ICD-VR,ICD-VR,CD1411-36QC,Ellipse VR ICD,US,af_detection_therapy,NA,matrix: af_detection_therapy not applicable to ICD-VR,
 ABT-PM1272-hf_diagnostics,Abbott,PM-SR,PM-SR,PM1272,Assurity MRI,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to PM-SR (unless the exact model documents it),yes
 ABT-PM1172-hf_diagnostics,Abbott,PM-SR,PM-SR,PM1172,Endurity MRI,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to PM-SR (unless the exact model documents it),yes
@@ -105,6 +123,10 @@ BSC-G225-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G225,VIGILANT CRT-D,
 BSC-G124-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G124,MOMENTUM CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 BSC-G125-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G125,MOMENTUM CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 BSC-G126-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G126,MOMENTUM CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
+BSC-D050-hf_diagnostics,Boston Scientific,ICD-VR,ICD-VR,D050,ORIGEN EL ICD VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
+BSC-D051-hf_diagnostics,Boston Scientific,ICD-VR,ICD-VR,D051,ORIGEN EL ICD VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
+BSC-D000-hf_diagnostics,Boston Scientific,ICD-VR,ICD-VR,D000,ORIGEN MINI ICD VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
+BSC-D001-hf_diagnostics,Boston Scientific,ICD-VR,ICD-VR,D001,ORIGEN MINI ICD VR,US,hf_diagnostics,NA,matrix: hf_diagnostics not applicable to ICD-VR (unless the exact model documents it),yes
 BSC-G172-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G172,AUTOGEN CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 BSC-G173-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G173,AUTOGEN CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,
 BSC-G175-multipoint_lv_pacing,Boston Scientific,CRT-D,CRT-D,G175,AUTOGEN CRT-D,US,multipoint_lv_pacing,NA,matrix: multipoint_lv_pacing not applicable to CRT-D with a bipolar (IS-1/LV-1) LV port,

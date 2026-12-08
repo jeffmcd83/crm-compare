@@ -3,7 +3,7 @@
 version: 1
 status_codes:
   EX: exact-model value; the model number must appear in doc_ref or quote
-  FP: copied from a base model to a suffix variant (review queue only; never auto-committed)
+  FP: copied from another model (review queue only for non-Abbott; blocked for Abbott and for never_propagate fields)
   NA: not applicable to this device type (matrix NA is decided in Python with 0 LLM tokens)
   RV: route to Jeff's review queue (data/review_queue.tsv)
 
@@ -46,8 +46,8 @@ feature_columns: [lv_quadripolar, hf_diagnostics, crt_optimization, multipoint_l
 # (atrial ATP); hf_diagnostics on PM-DR/CRT-P/CRT-D/ICD-DR/ICM.
 applicable_matrix:
   PM-SR:
-    applicable: [lv_quadripolar, af_detection_therapy, svt_discrimination, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
-    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, hf_diagnostics]
+    applicable: [lv_quadripolar, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, hf_diagnostics, svt_discrimination]   # svt_discrimination added 2026-12-08 (Jeff #6)
     unless_documented: [hf_diagnostics]     # NA unless the exact model's own document states it (a later EX with the model in doc_ref/quote overrides)
   PM-DR:
     applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
@@ -64,8 +64,9 @@ applicable_matrix:
     excluded: []
     excluded_if_lv_bipolar: [multipoint_lv_pacing]
   ICD-VR:
-    applicable: [lv_quadripolar, hf_diagnostics, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
-    excluded: [af_detection_therapy, crt_optimization, multipoint_lv_pacing]
+    applicable: [lv_quadripolar, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [af_detection_therapy, crt_optimization, multipoint_lv_pacing, hf_diagnostics]
+    unless_documented: [hf_diagnostics]     # Jeff 2026-12-08 #6: standard ICD-VR, auto-N/A unless an exact-model source documents it -> then RV (Jeff reviews)
   ICD-VR-DX:
     applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
     excluded: [crt_optimization, multipoint_lv_pacing]   # DX has atrial sensing, so af stays open; no LV port, so CRT/MPP stay excluded (my reading of "ICD-VR (non-DX)")
@@ -86,19 +87,23 @@ applicable_matrix:
     excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination, pacing_algorithms, rate_response_sensor, capture_management]
 
 # ---- never_propagate: hard block on any FP copy (physical footprint differs across connector variants, e.g. CDDRA300Q vs CDDRA300T)
+# Jeff 2026-12-08 #4: dimensions, volume, weight and connector specs are never copied across connector variants.
 never_propagate: [dimensions_mm, volume_cc, weight_g, header_connectors, mri_conditions]
 never_propagate_columns: [dimensions_mm, volume_cc, weight_g, connector_ports, mri_status, field_strength_tesla]   # resolved via attribute_aliases
+
+# ---- documented exception for soft (unless_documented) matrix N/A rows, e.g. ICD-VR hf_diagnostics
+soft_na_documented:
+  statuses: [EX, FP, RV]          # any answer carrying a value
+  require_model_named: true       # exact model number in doc_ref or quote
+  result: RV                      # route to review, never accepted outright
 
 # ---- vendor_rules --------------------------------------------------------------------------------
 vendor_rules:
   Abbott:
-    route_all_fills_to_review: true          # every EX/FP/NA answer from extraction -> RV (Jeff signs off)
-    fp_suffixes: [QC, Q, C, B, D, T]          # base-to-suffix propagation, e.g. CDHFA300 -> CDHFA300Q
-    fp_suffix_regex: '^CD.*\d(QC|Q|C|T|D|B)$'
-    fp_allowed_fields: [hf_diagnostics, crt_optimization, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, capture_management]   # firmware / algorithm / diagnostic only
-    fp_blocked_fields: [dimensions_mm, volume_cc, weight_g, connector_ports, mri_status, field_strength_tesla, rate_response_sensor, remote_monitoring, other_notable]   # footprint, connectors, sensor/telemetry hardware, mixed notes
-    quad_features: [lv_quadripolar, multipoint_lv_pacing]   # never propagated onto an IS-1 (bipolar LV) header
-    ref: "Jeff 2026-12-07 (new); changes Standing Decision 1 (Q/C variants never get base features) to review-queued FP"
+    route_all_fills_to_review: true          # every EX/NA answer from extraction -> RV (Jeff signs off); matrix auto-N/A rows stay auto-N/A (Jeff 2026-12-08 #5)
+    block_all_fp: true                       # Jeff 2026-12-08 #4: Standing Decision 1 - no base-to-suffix copying; a Q/C connector variant needs a source naming that exact variant (EX)
+    connector_variant_regex: '^CD.*\d(QC|Q|C|T|D|B)$'
+    ref: "Standing Decision 1 (Abbott Q/C connector variants stay NULL unless a source lists the exact variant); Jeff 2026-12-08 #4 removed base-to-suffix FP"
   Boston Scientific:
     reject_family_rgs: ['360197-004', '360196-004', '359405-004', '359407-004']
     tier_dependent_fields: [hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
@@ -106,11 +111,20 @@ vendor_rules:
     ref: "Pass101 (cover/all-tiers rule retired) + Pass102/Pass103"
   Biotronik:
     hold_review: [{brands: [Ilivia, Intica], field: atp_during_charging}]
-    ref: "Pass105 left ATP One Shot NULL on Ilivia/Intica (blanket 'not all functions' note); Pass122 lists it as a known dead end"
+    ref: "Pass 105 (sources/pass105/FILL_LOG.md): ATP One Shot left NULL on Ilivia/Intica (blanket 'not all functions' note). Jeff 2026-12-08 #1: cite Pass 105, not Pass 122"
   Medtronic:
-    value_map: [{field: rate_response_sensor, match: 'sensed patient activity', value: 'Activity sensor', status: RV}]
-    hold_review: [{brands: [Claria, Amplia, Compia, Cobalt, Crome, Percepta, Serena, Solara], field: multipoint_lv_pacing, quad_only: true}]
-    ref: "Pass124 left 'sensed patient activity' NULL (Jeff-level call); Standing Decision 5 covers Claria MRI DTMA2* MPP only - extended here per Jeff"
+    value_map: [{field: rate_response_sensor, match: 'sensed patient activity', value: 'Activity sensor', status: RV}]   # approved by Jeff 2026-12-08 #2, still RV for his sign-off
+    holds:
+      - id: SD5
+        model_regex: '^DTMA2'                # Standing Decision 5, exact scope: Claria MRI DTMA2*
+        field: multipoint_lv_pacing
+        applies_to: all_statuses             # no exception ("do NOT add as a feature")
+      - id: QUAD_MPP_2026_12_08
+        brands: [Claria, Amplia, Compia, Cobalt, Crome, Percepta, Serena, Solara]
+        quad_only: true                      # lv_quadripolar == Yes
+        field: multipoint_lv_pacing
+        unless_exact_model_us_source: ['multi-?point', '\bMPP\b']   # exception: EX + exact model in doc/quote + feature stated + US source
+    ref: "SD5 unchanged (Claria MRI DTMA2* only); separate Quad CRT MPP hold added per Jeff 2026-12-08 #3"
 
 # ---- all-supplier OUS rule (Jeff 2026-12-07, Pass125): US / dual-market devices need US sources -------
 ous_rule:

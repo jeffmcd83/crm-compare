@@ -68,15 +68,6 @@ def device_type(f, a):
     return cat
 
 
-def abbott_base(model, rules):
-    if not re.match(rules['vendor_rules']['Abbott']['fp_suffix_regex'], model):
-        return None
-    for s in rules['vendor_rules']['Abbott']['fp_suffixes']:
-        if model.endswith(s):
-            return model[:-len(s)]
-    return None
-
-
 def clean(s, n=120):
     s = re.sub(r'\s+', ' ', (s or '').replace('|', '/')).strip()
     return s[:n]
@@ -209,15 +200,8 @@ def postcheck(gap, ans, rules):
     if st == 'FP':
         if attr in rules['never_propagate_columns']:
             return blk(f'FP blocked: {attr} is never_propagate (physical footprint / connector / MRI)')
-        if vendor == 'Abbott':
-            ab = VR['Abbott']
-            base = abbott_base(model, rules)
-            if not base or norm(fpf) != norm(base):
-                return blk(f'FP blocked: Abbott FP only base->suffix (-Q/-C/-QC/-B/-D/-T); fp_from {fpf!r} is not the base of {model}')
-            if attr in ab['quad_features'] and gap.get('lv_quad') == 'No':
-                return blk('FP blocked: quadripolar feature onto an IS-1 (bipolar) header')
-            if attr in ab['fp_blocked_fields'] or attr not in ab['fp_allowed_fields']:
-                return blk(f'FP blocked: {attr} is not a firmware/algorithm/diagnostic field')
+        if vendor == 'Abbott' and VR['Abbott'].get('block_all_fp'):
+            return blk(f'FP blocked: Abbott - Standing Decision 1, no base-to-suffix copying (from {fpf or "?"}); the variant needs a source naming that exact variant')
         else:
             why.append('FP for a non-Abbott vendor: review only (Pass91/Pass102: no sibling copying)')
     if st == 'EX' and not model_named(model, doc, quote):
@@ -234,19 +218,34 @@ def postcheck(gap, ans, rules):
     if vendor == 'Biotronik':
         for h in VR['Biotronik']['hold_review']:
             if attr == h['field'] and any(x.lower() in gap['brand'].lower() for x in h['brands']) and st != 'RV':
-                why.append('Biotronik Ilivia/Intica atp_during_charging hold -> RV (Pass105/Pass122)'); st = 'RV'
+                why.append('Biotronik Ilivia/Intica atp_during_charging hold -> RV (Pass 105)'); st = 'RV'
     if vendor == 'Medtronic':
         for vm in VR['Medtronic']['value_map']:
             if attr == vm['field'] and (vm['match'] in val.lower() or vm['match'] in quote.lower()):
-                val = vm['value']; st = vm['status']; why.append(f"Medtronic '{vm['match']}' -> '{vm['value']}' (RV, Pass124)")
-        for h in VR['Medtronic']['hold_review']:
-            if attr == h['field'] and any(x.lower() in gap['brand'].lower() for x in h['brands']) and (not h.get('quad_only') or gap.get('lv_quad') == 'Yes') and st != 'RV':
-                why.append('Medtronic quad CRT multipoint_lv_pacing hold -> RV (Standing Decision 5, extended)'); st = 'RV'
+                val = vm['value']; st = vm['status']; why.append(f"Medtronic '{vm['match']}' -> '{vm['value']}' (RV for Jeff's sign-off; approved mapping 2026-12-08)")
+        for h in VR['Medtronic'].get('holds', []):
+            if attr != h['field']:
+                continue
+            if h.get('model_regex') and re.search(h['model_regex'], model) and st != 'RV':
+                why.append(f"{h['id']}: Claria MRI DTMA2* multipoint_lv_pacing -> RV (Standing Decision 5, exact scope)"); st = 'RV'
+            if h.get('brands') and any(x.lower() in gap['brand'].lower() for x in h['brands']) and (not h.get('quad_only') or gap.get('lv_quad') == 'Yes') and st != 'RV':
+                txt = val + ' ' + quote + ' ' + doc
+                stated = any(re.search(p, txt, re.I) for p in h.get('unless_exact_model_us_source', []))
+                ous = [p for p in rules['ous_rule']['ous_source_patterns'] if re.search(p, doc + ' ' + quote, re.I)]
+                if h.get('unless_exact_model_us_source') and st == 'EX' and model_named(model, doc, quote) and stated and not ous:
+                    why.append(f"{h['id']}: exact-model US source states Multipoint Pacing -> exception, kept {st}")
+                else:
+                    why.append(f"{h['id']}: Medtronic Quad CRT multipoint_lv_pacing hold -> RV (unless an exact-model US source states Multipoint Pacing)"); st = 'RV'
     # all-supplier OUS rule: US / dual devices need US sources
     if gap['mkt'] in rules['ous_rule']['us_markets'] and st in ('EX', 'FP', 'NA'):
         hit = [p for p in rules['ous_rule']['ous_source_patterns'] if re.search(p, doc + ' ' + quote, re.I)]
         if hit:
             why.append(f'OUS-looking source on a US/dual device -> RV ({hit[0]})'); st = 'RV'
+    # soft matrix N/A (unless_documented): a documented exact-model value goes to review instead of N/A
+    is_na, na_why, soft = prefilter(gap, rules)
+    snd = rules.get('soft_na_documented', {})
+    if is_na and soft and val and st in snd.get('statuses', []) and (not snd.get('require_model_named') or model_named(model, doc, quote)):
+        why.append(f"matrix N/A ({gap['class']} {attr}, unless documented) but an exact-model source documents it -> {snd.get('result', 'RV')}"); st = snd.get('result', 'RV')
     # Abbott: every new fill goes to Jeff
     if vendor == 'Abbott' and VR['Abbott']['route_all_fills_to_review'] and st in ('EX', 'NA', 'FP'):
         why.append(f'Abbott: all fills to review ({st} -> RV)'); st = 'RV'

@@ -9,7 +9,7 @@ R = x.load_rules()
 
 def gap(**k):
     g = dict(row_id='T', vendor='Medtronic', model='DTPA2D1', brand='Visia AF', category='ICD-VR', **{'class': 'ICD-VR'},
-             mkt='US', attr='hf_diagnostics', lv_quad='', current='NULL', hint='')
+             mkt='US', attr='af_detection_therapy', lv_quad='', current='NULL', hint='')
     g.update(k); return g
 
 
@@ -37,8 +37,7 @@ class T(unittest.TestCase):
 
     def test_abbott_always_rv(self):
         g = gap(vendor='Abbott', model='CDVRA500Q', brand='Gallant', attr='hf_diagnostics')
-        for a in (ans('EX', 'CorVue', 'CDVRA500Q US manual', 'CDVRA500Q CorVue'), ans('NA', '', 'CDVRA500Q', 'CDVRA500Q has none'),
-                  ans('FP', 'CorVue', 'CDVRA500 manual', 'q', 'CDVRA500')):
+        for a in (ans('EX', 'CorVue', 'CDVRA500Q US manual', 'CDVRA500Q CorVue'), ans('NA', '', 'CDVRA500Q', 'CDVRA500Q has none')):
             r = x.postcheck(g, a, R)
             self.assertEqual((r['status'], r['dest']), ('RV', 'review'), a)
 
@@ -98,6 +97,66 @@ class T(unittest.TestCase):
         self.assertEqual([len(i) for i in b], [28, 28, 28, 16])
         self.assertEqual(len(x.batches(list(range(60)), 10)[0]), 25)
         self.assertEqual(x.to_line(gap(hint='a|b')).count('|'), 6)
+
+    # ---------------- Jeff 2026-12-08 decisions ----------------
+    def test_d1_biotronik_cites_pass105(self):
+        g = gap(vendor='Biotronik', model='429525', brand='Ilivia Neo 7 VR-T', attr='atp_during_charging')
+        r = x.postcheck(g, ans('EX', 'ATP One Shot', '429525 US manual', '429525 ATP One Shot'), R)
+        self.assertEqual(r['status'], 'RV'); self.assertIn('Pass 105', '; '.join(r['reasons'])); self.assertNotIn('122', '; '.join(r['reasons']))
+        self.assertNotIn('Pass122', R['vendor_rules']['Biotronik']['ref'])
+
+    def test_d2_activity_sensor_mapping_rv(self):
+        g = gap(model='DDPA2D1', brand='Cobalt XT DR MRI SureScan', category='ICD-DR', attr='rate_response_sensor', **{'class': 'ICD-DR'})
+        r = x.postcheck(g, ans('EX', 'sensed patient activity', 'DDPA2D1 US manual', 'DDPA2D1 adjusts in response to changes in sensed patient activity'), R)
+        self.assertEqual((r['status'], r['value'], r['dest']), ('RV', 'Activity sensor', 'review'))
+
+    def test_d3_sd5_exact_scope(self):
+        for m in ('DTMA2D1', 'DTMA2QQ'):
+            g = gap(model=m, brand='Claria MRI CRT-D SureScan', category='CRT-D', attr='multipoint_lv_pacing', lv_quad='Yes', **{'class': 'CRT-D'})
+            r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'{m} US manual', f'{m} MultiPoint Pacing'), R)
+            self.assertEqual(r['status'], 'RV', m); self.assertIn('SD5', '; '.join(r['reasons']))
+
+    def test_d3_quad_mpp_hold_and_exception(self):
+        brands = [('DTMA1QQ', 'Claria MRI Quad CRT-D'), ('DTMB1QQ', 'Amplia MRI Quad'), ('DTMC1QQ', 'Compia MRI Quad'), ('DTPA2QQ', 'Cobalt XT HF Quad'),
+                  ('DTPC2QQ', 'Crome HF Quad'), ('W4TR01', 'Percepta Quad'), ('W4TR02', 'Serena Quad'), ('W4TR03', 'Solara Quad')]
+        for m, b in brands:
+            g = gap(model=m, brand=b, category='CRT-D', attr='multipoint_lv_pacing', lv_quad='Yes', **{'class': 'CRT-D'})
+            r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'{m} US manual', f'{m} MultiPoint Pacing'), R)   # exception
+            self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'), m)
+            r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', 'family brochure', 'MultiPoint Pacing available'), R)   # model not named
+            self.assertEqual(r['status'], 'RV', m)
+            r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'medtronic.com/en-GB {m} manual', f'{m} MultiPoint Pacing'), R)   # OUS source
+            self.assertEqual(r['status'], 'RV', m)
+            r = x.postcheck(g, ans('RV', '', '', ''), R)
+            self.assertEqual(r['status'], 'RV', m)
+
+    def test_d4_abbott_fp_blocked_sd1(self):
+        for attr in ('hf_diagnostics', 'pacing_algorithms', 'weight_g', 'dimensions_mm', 'volume_cc', 'connector_ports'):
+            g = gap(vendor='Abbott', model='CDDRA300Q', brand='Entrant DR ICD', attr=attr, **{'class': 'ICD-DR'})
+            self.assertEqual(x.postcheck(g, ans('FP', 'v', 'CDDRA300 manual', 'q', 'CDDRA300'), R)['dest'], 'blocked', attr)
+        g = gap(vendor='Abbott', model='CDDRA300Q', brand='Entrant DR ICD', attr='hf_diagnostics', **{'class': 'ICD-DR'})
+        r = x.postcheck(g, ans('EX', 'CorVue', 'CDDRA300Q US manual', 'CDDRA300Q CorVue'), R)   # exact-variant source -> RV (Abbott review)
+        self.assertEqual((r['status'], r['dest']), ('RV', 'review'))
+        for c in ('dimensions_mm', 'volume_cc', 'weight_g', 'header_connectors'):
+            self.assertIn(c, R['never_propagate'])
+
+    def test_d5_abbott_matrix_na_stays_auto_na(self):
+        g = gap(vendor='Abbott', model='CDVRA500Q', brand='Gallant VR ICD', attr='af_detection_therapy')
+        self.assertTrue(x.prefilter(g, R)[0])
+
+    def test_d6_pm_sr_svt_excluded(self):
+        self.assertTrue(x.prefilter(gap(**{'class': 'PM-SR'}, attr='svt_discrimination'), R)[0])
+
+    def test_d6_icd_vr_hf_soft(self):
+        g = gap(vendor='Boston Scientific', model='D433', brand='Resonate EL ICD', attr='hf_diagnostics')
+        na, why, soft = x.prefilter(g, R)
+        self.assertTrue(na and soft)
+        r = x.postcheck(g, ans('EX', 'HeartLogic', 'D433 US spec sheet', 'D433 HeartLogic'), R)
+        self.assertEqual((r['status'], r['dest']), ('RV', 'review'))
+        r = x.postcheck(g, ans('NA', '', 'D433 US spec sheet', 'D433 has no HF diagnostics'), R)   # answer agrees with the matrix N/A
+        self.assertEqual(r['status'], 'NA')
+        for cls in ('PM-DR', 'CRT-P', 'CRT-D', 'ICD-DR', 'ICM'):
+            self.assertFalse(x.prefilter(gap(**{'class': cls}, attr='hf_diagnostics'), R)[0], cls)
 
     def test_parse_reply(self):
         a = x.parse_reply('MDT-X-hf|ex|OptiVol|doc|q|\njunk')
