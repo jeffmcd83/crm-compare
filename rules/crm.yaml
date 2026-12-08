@@ -48,7 +48,7 @@ applicable_matrix:
   PM-SR:
     applicable: [lv_quadripolar, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
     excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, hf_diagnostics, svt_discrimination]   # svt_discrimination added 2026-12-08 (Jeff #6)
-    unless_documented: [hf_diagnostics]     # NA unless the exact model's own document states it (a later EX with the model in doc_ref/quote overrides)
+    unless_documented: [hf_diagnostics]     # soft: auto-N/A unless an exact-model source documents it -> then RV (Jeff reviews)
   PM-DR:
     applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
     excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination]
