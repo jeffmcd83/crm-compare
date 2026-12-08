@@ -84,6 +84,7 @@ applicable_matrix:
     excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination]
   ICM:
     applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, remote_monitoring, other_notable]
+# hf_diagnostics open (not N/A) - Jeff 2026-12-08 (pt224u): left open for research on PM-VDDR, Leadless-PM, S-ICD, EV-ICD and ICD-VR-DX (also open on PM-DR, CRT-P, CRT-D, ICD-DR, ICM).
     excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination, pacing_algorithms, rate_response_sensor, capture_management]
 
 # ---- never_propagate: hard block on any FP copy (physical footprint differs across connector variants, e.g. CDDRA300Q vs CDDRA300T)
@@ -123,7 +124,7 @@ vendor_rules:
         brands: [Claria, Amplia, Compia, Cobalt, Crome, Percepta, Serena, Solara]
         quad_only: true                      # lv_quadripolar == Yes
         field: multipoint_lv_pacing
-        unless_exact_model_us_source: ['multi-?point', '\bMPP\b']   # exception: EX + exact model in doc/quote + feature stated + US source
+        result: RV                           # Jeff 2026-12-08 (pt224u): always RV, even when an exact-model US source states Multipoint Pacing (no accept path)
     ref: "SD5 unchanged (Claria MRI DTMA2* only); separate Quad CRT MPP hold added per Jeff 2026-12-08 #3"
 
 # ---- all-supplier OUS rule (Jeff 2026-12-07, Pass125): US / dual-market devices need US sources -------

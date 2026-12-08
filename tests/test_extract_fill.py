@@ -116,13 +116,13 @@ class T(unittest.TestCase):
             r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'{m} US manual', f'{m} MultiPoint Pacing'), R)
             self.assertEqual(r['status'], 'RV', m); self.assertIn('SD5', '; '.join(r['reasons']))
 
-    def test_d3_quad_mpp_hold_and_exception(self):
+    def test_d3_quad_mpp_hold_always_rv(self):
         brands = [('DTMA1QQ', 'Claria MRI Quad CRT-D'), ('DTMB1QQ', 'Amplia MRI Quad'), ('DTMC1QQ', 'Compia MRI Quad'), ('DTPA2QQ', 'Cobalt XT HF Quad'),
                   ('DTPC2QQ', 'Crome HF Quad'), ('W4TR01', 'Percepta Quad'), ('W4TR02', 'Serena Quad'), ('W4TR03', 'Solara Quad')]
         for m, b in brands:
             g = gap(model=m, brand=b, category='CRT-D', attr='multipoint_lv_pacing', lv_quad='Yes', **{'class': 'CRT-D'})
-            r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'{m} US manual', f'{m} MultiPoint Pacing'), R)   # exception
-            self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'), m)
+            r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'{m} US manual', f'{m} MultiPoint Pacing'), R)   # exact-model US source: still RV (Jeff pt224u)
+            self.assertEqual((r['status'], r['dest']), ('RV', 'review'), m)
             r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', 'family brochure', 'MultiPoint Pacing available'), R)   # model not named
             self.assertEqual(r['status'], 'RV', m)
             r = x.postcheck(g, ans('EX', 'MultiPoint Pacing', f'medtronic.com/en-GB {m} manual', f'{m} MultiPoint Pacing'), R)   # OUS source
@@ -161,6 +161,17 @@ class T(unittest.TestCase):
     def test_parse_reply(self):
         a = x.parse_reply('MDT-X-hf|ex|OptiVol|doc|q|\njunk')
         self.assertEqual(a['MDT-X-hf']['status'], 'EX')
+
+
+    def test_hf_open_on_unaddressed_classes(self):
+        for cls in ('PM-VDDR', 'Leadless-PM', 'S-ICD', 'EV-ICD', 'ICD-VR-DX', 'PM-DR', 'CRT-P', 'CRT-D', 'ICD-DR', 'ICM'):
+            m = R['applicable_matrix'][cls]
+            self.assertIn('hf_diagnostics', m['applicable'], cls)
+            self.assertNotIn('hf_diagnostics', m['excluded'], cls)
+            self.assertNotIn('hf_diagnostics', m.get('unless_documented', []), cls)
+            self.assertFalse(x.prefilter(gap(**{'class': cls}, attr='hf_diagnostics'), R)[0], cls)
+        self.assertIn('Jeff 2026-12-08 (pt224u): left open for research on PM-VDDR, Leadless-PM, S-ICD, EV-ICD and ICD-VR-DX',
+                      open(os.path.join(x.REPO, 'rules', 'crm.yaml')).read())
 
 
 if __name__ == '__main__':

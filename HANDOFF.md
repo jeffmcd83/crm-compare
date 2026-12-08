@@ -86,3 +86,9 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Counts (2026-12-08, 1,651 active applicable blanks): auto N/A 180 (was 158): CRT-D MPP bipolar 59, CRT-P MPP bipolar 19, ICD-VR AF 55, ICD-VR HF 22 (new), PM-SR HF 25. Manual work queue 1,471 (was 1,493). Raw scope: auto N/A 999 (was 937).
 - Tests: `python3 -m unittest discover -s tests` -> 23 checks. Compiled `__pycache__` files removed from the branch.
 - Still staged on this branch only; merge needs Jeff's explicit "merge to main".
+
+### 2026-12-08 — Jeff's two follow-up tweaks, then merge to main (Jeff pt224u: "Apply those two tweaks, rerun tests, and then merge `ai/add-rules-engine` to `main`.")
+1. Medtronic Quad multipoint hold (Quad Claria/Amplia/Compia/Cobalt/Crome/Percepta/Serena/Solara): the exact-model-US-source exception is removed. Every answer, including EX with an exact-model US source stating Multipoint Pacing, goes to RV (review queue). 13 active blank rows.
+2. hf_diagnostics stays open (not N/A) for research on PM-VDDR, Leadless-PM, S-ICD, EV-ICD and ICD-VR-DX. Now stated explicitly in a dated comment in rules/crm.yaml, with a test.
+- Tests: 24 checks, all pass. Counts unchanged: auto N/A 180 of the 1,651 active applicable blanks; manual work queue 1,471.
+- The rules engine is pipeline tooling only. It does not change the site, the guide data or any version string (site stays v1.8.35).

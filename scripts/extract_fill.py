@@ -229,13 +229,7 @@ def postcheck(gap, ans, rules):
             if h.get('model_regex') and re.search(h['model_regex'], model) and st != 'RV':
                 why.append(f"{h['id']}: Claria MRI DTMA2* multipoint_lv_pacing -> RV (Standing Decision 5, exact scope)"); st = 'RV'
             if h.get('brands') and any(x.lower() in gap['brand'].lower() for x in h['brands']) and (not h.get('quad_only') or gap.get('lv_quad') == 'Yes') and st != 'RV':
-                txt = val + ' ' + quote + ' ' + doc
-                stated = any(re.search(p, txt, re.I) for p in h.get('unless_exact_model_us_source', []))
-                ous = [p for p in rules['ous_rule']['ous_source_patterns'] if re.search(p, doc + ' ' + quote, re.I)]
-                if h.get('unless_exact_model_us_source') and st == 'EX' and model_named(model, doc, quote) and stated and not ous:
-                    why.append(f"{h['id']}: exact-model US source states Multipoint Pacing -> exception, kept {st}")
-                else:
-                    why.append(f"{h['id']}: Medtronic Quad CRT multipoint_lv_pacing hold -> RV (unless an exact-model US source states Multipoint Pacing)"); st = 'RV'
+                why.append(f"{h['id']}: Medtronic Quad CRT multipoint_lv_pacing hold -> RV (always, incl. exact-model US sources; Jeff 2026-12-08)"); st = 'RV'
     # all-supplier OUS rule: US / dual devices need US sources
     if gap['mkt'] in rules['ous_rule']['us_markets'] and st in ('EX', 'FP', 'NA'):
         hit = [p for p in rules['ous_rule']['ous_source_patterns'] if re.search(p, doc + ' ' + quote, re.I)]
