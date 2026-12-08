@@ -1,7 +1,7 @@
 # HANDOFF — Cardiac Rhythm Management (CRM) guide
 Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
-Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
+Latest release: **v1.8.33** (2026-12-07, UI only: Export slides hidden behind a feature flag, see below). Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
 
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
