@@ -109,3 +109,10 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - **Branches:** no branches were deleted. `main` and `ai/*` branches are intact in git.
 - **To re-enable:** GitHub repo → Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`. Note that this would make HANDOFF.md public again on github.io.
 - HANDOFF-only change; no site or data files touched.
+
+## 2026-12-08 — STAGED (branch `ai/fill-pass-126`, NOT on main, NOT live): Pass 126 gap fill, proposed v1.8.37
+- Jeff: "run a fill". 24 blank cells filled from US-edition official manufacturer documents only (Medtronic US manual library `manuals.medtronic.com` device/implant manuals; Boston Scientific US LUX-Dx spec sheets). No filled cell changed. Citations (doc, section, quote) in `pipeline/data/pass126_FILL_LOG.md`; rules-engine post-check result in `pipeline/data/pass126_accepted_fills.csv` (24 EX) and `pipeline/data/pass126_review_queue.tsv` (4 RV, not applied).
+- By vendor: Medtronic 16 (`other_notable`: Azure XT SR W1SR01; Percepta/Serena/Solara CRT-P W1TR01/02/03 + Quad W4TR01/02/03; Attesta ATDR01/ATDRL1/ATDRS1/ATSR01; Adapta ADDR01/ADSR01/ADVDD01; Sensia SEDR01/SESR01); Boston Scientific 8 (LUX-Dx M301/M302/M312 ICMs: `af_detection_therapy` 3, `other_notable` 3, `remote_monitoring` 2).
+- Manual work queue 1,471 -> 1,447 rows; auto-N/A still 180; applicable-cell fill rate 59.9% -> 60.5% (2,744 -> 2,768 of 4,578).
+- Abbott: nothing filled. 785 queue rows listed in `pipeline/data/pass126_abbott_review_list.csv` for Jeff's decision (SD1 sibling values shown as candidates only).
+- Go live only on Jeff's explicit "push live": merge `ai/fill-pass-126` to main (fast-forward), tag v1.8.37, Cloudflare auto-deploys. Rebuild already done on the branch (`app/VERSION` = v1.8.37, cache id `crm-root-v1.8.37-*`).

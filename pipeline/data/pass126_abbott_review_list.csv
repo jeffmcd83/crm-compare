@@ -1,0 +1,786 @@
+model,brand,class_,market,field,reason_code,sibling_model,sibling_value_candidate,decision_needed
+CDDRA300Q,Entrant DR ICD,ICD-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDDRA300Q,Entrant DR ICD,ICD-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDDRA300T,Entrant DR ICD,ICD-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300Q,Entrant HF CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300Q,Entrant HF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300Q,Entrant HF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,crt_optimization,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,svt_discrimination,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300T,Entrant HF CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300D,Entrant HF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300D,Entrant HF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300B,Entrant HF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA300B,Entrant HF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDVRA600Q,Neutrino NxT VR ICD,ICD-VR,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDVRA600Q,Neutrino NxT VR ICD,ICD-VR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDVRA600Q,Neutrino NxT VR ICD,ICD-VR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDVRA600Q,Neutrino NxT VR ICD,ICD-VR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDVRA600Q,Neutrino NxT VR ICD,ICD-VR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDVRA600Q,Neutrino NxT VR ICD,ICD-VR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDDRA600Q,Neutrino NxT DR ICD,ICD-DR,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDDRA600Q,Neutrino NxT DR ICD,ICD-DR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDDRA600Q,Neutrino NxT DR ICD,ICD-DR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDDRA600Q,Neutrino NxT DR ICD,ICD-DR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDDRA600Q,Neutrino NxT DR ICD,ICD-DR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDDRA600Q,Neutrino NxT DR ICD,ICD-DR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600Q,Neutrino NxT HF CRT-D,CRT-D,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600Q,Neutrino NxT HF CRT-D,CRT-D,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600Q,Neutrino NxT HF CRT-D,CRT-D,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600Q,Neutrino NxT HF CRT-D,CRT-D,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600Q,Neutrino NxT HF CRT-D,CRT-D,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600Q,Neutrino NxT HF CRT-D,CRT-D,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,hf_diagnostics,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,crt_optimization,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,multipoint_lv_pacing,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,af_detection_therapy,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600T,Neutrino NxT HF CRT-D,CRT-D,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,crt_optimization,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,svt_discrimination,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600D,Neutrino NxT HF CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,crt_optimization,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,svt_discrimination,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CDHFA600B,Neutrino NxT HF CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,atp_during_charging,AB_SD1,CD1411-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1411-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,capture_management,AB_SD1,CD1411-36,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,remote_monitoring,AB_SD1,CD1411-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36Q,Ellipse VR ICD,ICD-VR,US,other_notable,AB_SD1,CD1411-36,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,hf_diagnostics,AB_SD1,CD2411-36,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,af_detection_therapy,AB_SD1,CD2411-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,atp_during_charging,AB_SD1,CD2411-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2411-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,capture_management,AB_SD1,CD2411-36,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,remote_monitoring,AB_SD1,CD2411-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36Q,Ellipse DR ICD,ICD-DR,US,other_notable,AB_SD1,CD2411-36,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36QC,Ellipse VR ICD,ICD-VR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1377-36C,Ellipse VR ICD,ICD-VR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,hf_diagnostics,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,af_detection_therapy,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36QC,Ellipse DR ICD,ICD-DR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,hf_diagnostics,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,af_detection_therapy,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2377-36C,Ellipse DR ICD,ICD-DR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,atp_during_charging,AB_SD1,CD1357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,capture_management,AB_SD1,CD1357-40,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,remote_monitoring,AB_SD1,CD1357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40Q,Fortify Assura VR ICD,ICD-VR,US,other_notable,AB_SD1,CD1357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,hf_diagnostics,AB_SD1,CD2357-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,af_detection_therapy,AB_SD1,CD2357-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,atp_during_charging,AB_SD1,CD2357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,capture_management,AB_SD1,CD2357-40,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,remote_monitoring,AB_SD1,CD2357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40Q,Fortify Assura DR ICD,ICD-DR,US,other_notable,AB_SD1,CD2357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40QC,Fortify Assura VR ICD,ICD-VR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,svt_discrimination,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD1359-40C,Fortify Assura VR ICD,ICD-VR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,hf_diagnostics,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,af_detection_therapy,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40QC,Fortify Assura DR ICD,ICD-DR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,hf_diagnostics,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,af_detection_therapy,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,atp_during_charging,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,noise_oversensing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,pacing_algorithms,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,rate_response_sensor,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,capture_management,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD2359-40C,Fortify Assura DR ICD,ICD-DR,OUS,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3369-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3369-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,multipoint_lv_pacing,AB_SD1,CD3369-40,MultiPoint Pacing,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3369-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3369-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3369-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,capture_management,AB_SD1,CD3369-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3369-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40Q,Quadra Assura MP CRT-D,CRT-D,US,other_notable,AB_SD1,CD3369-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3357-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3357-40,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3357-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3357-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40Q,Unify Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,atp_during_charging,AB_SD1,CD1275-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1275-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,capture_management,AB_SD1,CD1275-36,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,remote_monitoring,AB_SD1,CD1275-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1275-36Q,Ellipse VR ICD,ICD-VR,US,other_notable,AB_SD1,CD1275-36,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1275-36,Ellipse VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1275-36,Ellipse VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,atp_during_charging,AB_SD1,CD1411-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1411-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,capture_management,AB_SD1,CD1411-36,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,remote_monitoring,AB_SD1,CD1411-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36C,Ellipse VR ICD,ICD-VR,US,other_notable,AB_SD1,CD1411-36,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36,Ellipse VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36,Ellipse VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36,Ellipse DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36,Ellipse DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,hf_diagnostics,AB_SD1,CD2411-36,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,af_detection_therapy,AB_SD1,CD2411-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,atp_during_charging,AB_SD1,CD2411-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2411-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,capture_management,AB_SD1,CD2411-36,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,remote_monitoring,AB_SD1,CD2411-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36QC,Ellipse DR ICD,ICD-DR,US,other_notable,AB_SD1,CD2411-36,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,atp_during_charging,AB_SD1,CD1357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,capture_management,AB_SD1,CD1357-40,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,remote_monitoring,AB_SD1,CD1357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40C,Fortify Assura VR ICD,ICD-VR,US,other_notable,AB_SD1,CD1357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1257-40,Fortify Assura VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1257-40,Fortify Assura VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,hf_diagnostics,AB_SD1,CD2357-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,af_detection_therapy,AB_SD1,CD2357-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,atp_during_charging,AB_SD1,CD2357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,capture_management,AB_SD1,CD2357-40,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,remote_monitoring,AB_SD1,CD2357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40C,Fortify Assura DR ICD,ICD-DR,US,other_notable,AB_SD1,CD2357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2275-36,Ellipse DR ICD,ICD-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2275-36,Ellipse DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2275-36,Ellipse DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,af_detection_therapy,AB_SD1,CD2275-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,atp_during_charging,AB_SD1,CD2275-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2275-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,capture_management,AB_SD1,CD2275-36,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,remote_monitoring,AB_SD1,CD2275-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2275-36Q,Ellipse DR ICD,ICD-DR,US,other_notable,AB_SD1,CD2275-36,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3211-36,Promote CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36,Promote CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36,Promote CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36,Promote CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36,Promote CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36,Promote CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3211-36,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3211-36Q,Promote CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3211-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3211-36Q,Promote CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3211-36Q,Promote CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3211-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3211-36Q,Promote CRT-D,CRT-D,US,other_notable,AB_SD1,CD3211-36,Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40,Unify CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3231-40,Unify CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3231-40Q,Unify CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3231-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3231-40,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3231-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3231-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3231-40,Low Frequency Attenuation,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3231-40Q,Unify CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3231-40Q,Unify CRT-D,CRT-D,US,capture_management,AB_SD1,CD3231-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3231-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3231-40Q,Unify CRT-D,CRT-D,US,other_notable,AB_SD1,CD3231-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40,Unify Quadra CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3249-40,Unify Quadra CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3249-40,Unify Quadra CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3249-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3249-40,Auto VectSelect Quartet Test; QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3249-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3249-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3249-40,Low Frequency Attenuation,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,capture_management,AB_SD1,CD3249-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3249-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3249-40Q,Unify Quadra CRT-D,CRT-D,US,other_notable,AB_SD1,CD3249-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40,Unify Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3257-40,Unify Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3257-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3257-40,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3257-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3257-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3257-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3257-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3257-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3257-40Q,Unify Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3257-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40,Quadra Assura CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3265-40,Quadra Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3265-40,Quadra Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40,Unify Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40,Unify Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3357-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3357-40,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3357-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3357-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40C,Unify Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3357-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3357-40,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3357-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3357-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3357-40QC,Unify Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40,Quadra Assura CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40,Quadra Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40,Quadra Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36,Promote Accel CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36,Promote Accel CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36,Promote Accel CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36,Promote Accel CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36,Promote Accel CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3215-36,QuickOpt,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3215-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,capture_management,AB_SD1,CD3215-36,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3215-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3215-36Q,Promote Accel CRT-D,CRT-D,US,other_notable,AB_SD1,CD3215-36,Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+3207-36,Promote RF CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-36,Promote RF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-36,Promote RF CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-36,Promote RF CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-36,Promote RF CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-36,Promote RF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-36,Promote RF CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3207-30,Promote RF CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-36,Promote CRT-D,CRT-D,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+3107-30,Promote CRT-D,CRT-D,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1231-40,Fortify VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1231-40,Fortify VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1231-40Q,Fortify VR,ICD-VR,US,atp_during_charging,AB_SD1,CD1231-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1231-40Q,Fortify VR,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1231-40,Low Frequency Attenuation,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1231-40Q,Fortify VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1231-40Q,Fortify VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1231-40Q,Fortify VR,ICD-VR,US,capture_management,AB_SD1,CD1231-40,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1231-40Q,Fortify VR,ICD-VR,US,remote_monitoring,AB_SD1,CD1231-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1231-40Q,Fortify VR,ICD-VR,US,other_notable,AB_SD1,CD1231-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40,Fortify DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2231-40,Fortify DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2231-40Q,Fortify DR,ICD-DR,US,hf_diagnostics,AB_SD1,CD2231-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40Q,Fortify DR,ICD-DR,US,af_detection_therapy,AB_SD1,CD2231-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40Q,Fortify DR,ICD-DR,US,atp_during_charging,AB_SD1,CD2231-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40Q,Fortify DR,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2231-40,Low Frequency Attenuation,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40Q,Fortify DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2231-40Q,Fortify DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2231-40Q,Fortify DR,ICD-DR,US,capture_management,AB_SD1,CD2231-40,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40Q,Fortify DR,ICD-DR,US,remote_monitoring,AB_SD1,CD2231-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2231-40Q,Fortify DR,ICD-DR,US,other_notable,AB_SD1,CD2231-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,atp_during_charging,AB_SD1,CD1257-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1257-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,capture_management,AB_SD1,CD1257-40,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,remote_monitoring,AB_SD1,CD1257-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1257-40Q,Fortify Assura VR,ICD-VR,US,other_notable,AB_SD1,CD1257-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40,Fortify Assura DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2257-40,Fortify Assura DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,hf_diagnostics,AB_SD1,CD2257-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,af_detection_therapy,AB_SD1,CD2257-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,atp_during_charging,AB_SD1,CD2257-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2257-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,capture_management,AB_SD1,CD2257-40,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,remote_monitoring,AB_SD1,CD2257-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2257-40Q,Fortify Assura DR,ICD-DR,US,other_notable,AB_SD1,CD2257-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1311-36,Ellipse VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1311-36,Ellipse VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1311-36Q,Ellipse VR,ICD-VR,US,atp_during_charging,AB_SD1,CD1311-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1311-36Q,Ellipse VR,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1311-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1311-36Q,Ellipse VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1311-36Q,Ellipse VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1311-36Q,Ellipse VR,ICD-VR,US,capture_management,AB_SD1,CD1311-36,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1311-36Q,Ellipse VR,ICD-VR,US,remote_monitoring,AB_SD1,CD1311-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1311-36Q,Ellipse VR,ICD-VR,US,other_notable,AB_SD1,CD1311-36,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36,Ellipse DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2311-36,Ellipse DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2311-36Q,Ellipse DR,ICD-DR,US,hf_diagnostics,AB_SD1,CD2311-36,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36Q,Ellipse DR,ICD-DR,US,af_detection_therapy,AB_SD1,CD2311-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36Q,Ellipse DR,ICD-DR,US,atp_during_charging,AB_SD1,CD2311-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36Q,Ellipse DR,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2311-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36Q,Ellipse DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2311-36Q,Ellipse DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2311-36Q,Ellipse DR,ICD-DR,US,capture_management,AB_SD1,CD2311-36,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36Q,Ellipse DR,ICD-DR,US,remote_monitoring,AB_SD1,CD2311-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2311-36Q,Ellipse DR,ICD-DR,US,other_notable,AB_SD1,CD2311-36,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1211-36,Current+ VR,ICD-VR,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36,Current+ VR,ICD-VR,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36,Current+ VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36,Current+ VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36,Current+ VR,ICD-VR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36Q,Current+ VR,ICD-VR,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36Q,Current+ VR,ICD-VR,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36Q,Current+ VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36Q,Current+ VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36Q,Current+ VR,ICD-VR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1211-36Q,Current+ VR,ICD-VR,US,remote_monitoring,AB_SD1,CD1211-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1211-36Q,Current+ VR,ICD-VR,US,other_notable,AB_SD1,CD1211-36,Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2211-36,Current+ DR,ICD-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36,Current+ DR,ICD-DR,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36,Current+ DR,ICD-DR,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36,Current+ DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36,Current+ DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36,Current+ DR,ICD-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,af_detection_therapy,AB_SD1,CD2211-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2211-36Q,Current+ DR,ICD-DR,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2211-36Q,Current+ DR,ICD-DR,US,remote_monitoring,AB_SD1,CD2211-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2211-36Q,Current+ DR,ICD-DR,US,other_notable,AB_SD1,CD2211-36,Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+1107-36,Current VR,ICD-VR,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+1107-36,Current VR,ICD-VR,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+1107-36,Current VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+1107-36,Current VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+1107-36,Current VR,ICD-VR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+1107-36,Current VR,ICD-VR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,atp_during_charging,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,noise_oversensing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+2107-36,Current DR,ICD-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40,Fortify Assura DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40,Fortify Assura DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,atp_during_charging,AB_SD1,CD1357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,capture_management,AB_SD1,CD1357-40,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,remote_monitoring,AB_SD1,CD1357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1357-40QC,Fortify Assura VR,ICD-VR,US,other_notable,AB_SD1,CD1357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,hf_diagnostics,AB_SD1,CD2357-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,af_detection_therapy,AB_SD1,CD2357-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,atp_during_charging,AB_SD1,CD2357-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2357-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,capture_management,AB_SD1,CD2357-40,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,remote_monitoring,AB_SD1,CD2357-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2357-40QC,Fortify Assura DR,ICD-DR,US,other_notable,AB_SD1,CD2357-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,atp_during_charging,AB_SD1,CD1411-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,noise_oversensing_algorithms,AB_SD1,CD1411-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,capture_management,AB_SD1,CD1411-36,V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,remote_monitoring,AB_SD1,CD1411-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD1411-36QC,Ellipse VR ICD,ICD-VR,US,other_notable,AB_SD1,CD1411-36,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,hf_diagnostics,AB_SD1,CD2411-36,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,af_detection_therapy,AB_SD1,CD2411-36,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,atp_during_charging,AB_SD1,CD2411-36,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,noise_oversensing_algorithms,AB_SD1,CD2411-36,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,capture_management,AB_SD1,CD2411-36,ACap Confirm; V AutoCapture,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,remote_monitoring,AB_SD1,CD2411-36,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD2411-36C,Ellipse DR ICD,ICD-DR,US,other_notable,AB_SD1,CD2411-36,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3365-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3365-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3365-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3365-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3365-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3365-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3365-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40Q,Quadra Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3365-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3365-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3365-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3365-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3365-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3365-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3365-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3365-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40QC,Quadra Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3365-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3365-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3365-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3365-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3365-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3365-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3365-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3365-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3365-40C,Quadra Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3365-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3265-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3265-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3265-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3265-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3265-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,capture_management,AB_SD1,CD3265-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3265-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3265-40Q,Quadra Assura CRT-D,CRT-D,US,other_notable,AB_SD1,CD3265-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40,QUADRA ASSURA MP CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40,QUADRA ASSURA MP CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3369-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3369-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,multipoint_lv_pacing,AB_SD1,CD3369-40,MultiPoint Pacing,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3369-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3369-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3369-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,capture_management,AB_SD1,CD3369-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3369-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40C,QUADRA ASSURA MP CRT-D,CRT-D,US,other_notable,AB_SD1,CD3369-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3369-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3369-40,Auto VectSelect Quartet Test; QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,multipoint_lv_pacing,AB_SD1,CD3369-40,MultiPoint Pacing,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3369-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3369-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3369-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,capture_management,AB_SD1,CD3369-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3369-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3369-40QC,QUADRA ASSURA MP CRT-D,CRT-D,US,other_notable,AB_SD1,CD3369-40,DecisionTx Programming; DynamicTx Over-Current Detection; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40,QUADRA ASSURA MP CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3269-40,QUADRA ASSURA MP CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,hf_diagnostics,AB_SD1,CD3269-40,CorVue Thoracic Impedance Monitoring,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,crt_optimization,AB_SD1,CD3269-40,QuickOpt; SyncAV CRT,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,multipoint_lv_pacing,AB_SD1,CD3269-40,MultiPoint Pacing,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,af_detection_therapy,AB_SD1,CD3269-40,AT/AF Alert Triggers; Enhanced AT/AF Diagnostics,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,atp_during_charging,AB_SD1,CD3269-40,ATP Prior to and While Charging,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,noise_oversensing_algorithms,AB_SD1,CD3269-40,Low Frequency Attenuation; SecureSense RV Lead Noise Discrimination,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,capture_management,AB_SD1,CD3269-40,ACap Confirm; BiVCap Confirm,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,remote_monitoring,AB_SD1,CD3269-40,RF Telemetry,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+CD3269-40Q,QUADRA ASSURA MP CRT-D,CRT-D,US,other_notable,AB_SD1,CD3269-40,DecisionTx Programming; Patient Notifier,Standing Decision 1: needs a source naming this exact connector variant; sibling value is shown only as a candidate and is NOT copied
+DM3500,Confirm Rx,ICM,US,hf_diagnostics,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+DM3500,Confirm Rx,ICM,US,af_detection_therapy,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+DM3500,Confirm Rx,ICM,US,remote_monitoring,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+DM3500,Confirm Rx,ICM,US,other_notable,AB_OUS,,,"OUS-only device: OUS sources are allowed by the 2026-12-07 rule, but Abbott still needs Jeff go-ahead"
+DM4500,Jot Dx,ICM,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM4500,Jot Dx,ICM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM4500,Jot Dx,ICM,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM4500,Jot Dx,ICM,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5000,Assert-IQ 3,ICM,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5000,Assert-IQ 3,ICM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5000,Assert-IQ 3,ICM,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5000,Assert-IQ 3,ICM,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5300,Assert-IQ 3+,ICM,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5300,Assert-IQ 3+,ICM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5300,Assert-IQ 3+,ICM,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5300,Assert-IQ 3+,ICM,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5500,Assert-IQ EL+,ICM,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5500,Assert-IQ EL+,ICM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5500,Assert-IQ EL+,ICM,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5500,Assert-IQ EL+,ICM,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1272,Assurity MRI,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2272,Assurity MRI,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1172,Endurity MRI,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1172,Endurity MRI,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1172,Endurity MRI,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2172,Endurity MRI,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2172,Endurity MRI,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP112V,Aveir VR,Leadless-PM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP112V,Aveir VR,Leadless-PM,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP112V,Aveir VR,Leadless-PM,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP202V,Aveir DR Ventricular LP,Leadless-PM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP202V,Aveir DR Ventricular LP,Leadless-PM,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP202V,Aveir DR Ventricular LP,Leadless-PM,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP201A,Aveir DR Atrial LP,Leadless-PM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP201A,Aveir DR Atrial LP,Leadless-PM,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP201A,Aveir DR Atrial LP,Leadless-PM,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP203A,AVEIR AR 2,Leadless-PM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP203A,AVEIR AR 2,Leadless-PM,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP203A,AVEIR AR 2,Leadless-PM,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3542,Quadra Allure,CRT-P,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3242,Allure Quadra,CRT-P,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3120,Allure,CRT-P,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3140,Allure Quadra,CRT-P,US,multipoint_lv_pacing,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3140,Allure Quadra,CRT-P,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3160,Quadra Allure MP,CRT-P,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1160,Endurity,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1160,Endurity,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2160,Endurity,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2160,Endurity,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1260,Assurity+,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1260,Assurity+,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1260,Assurity+,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1260,Assurity+,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1260,Assurity+,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2260,Assurity+,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3110,Anthem,CRT-P,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3110,Anthem,CRT-P,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3110,Anthem,CRT-P,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3210,Anthem,CRT-P,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM3210,Anthem,CRT-P,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1110,Accent SR,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2110,Accent DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2110,Accent DR,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1210,Accent SR RF,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2210,Accent DR RF,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2210,Accent DR RF,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5620,Zephyr SR,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5620,Zephyr SR,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5620,Zephyr SR,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5620,Zephyr SR,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5620,Zephyr SR,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5820,Zephyr DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5626,Zephyr XL SR,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5626,Zephyr XL SR,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5626,Zephyr XL SR,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5626,Zephyr XL SR,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5626,Zephyr XL SR,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5826,Zephyr XL DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1240,Assurity SR,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2240,Assurity DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5356,Verity ADx XL DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456,Verity ADx XL VDR,PM-VDDR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5456i,Verity ADx XL VDR,PM-VDDR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5156,Verity ADx XL SR,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5156,Verity ADx XL SR,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5156,Verity ADx XL SR,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5156,Verity ADx XL SR,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5156,Verity ADx XL SR,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5056,Verity ADx XL SC,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5056,Verity ADx XL SC,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5056,Verity ADx XL SC,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5056,Verity ADx XL SC,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5056,Verity ADx XL SC,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5256,Verity ADx XL DC,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5816,Victory DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5816,Victory DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5816,Victory DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5810,Victory DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5810,Victory DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5810,Victory DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5286,Identity DC,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5376,Identity DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5376,Identity DR,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5376,Identity DR,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5376,Identity DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5376,Identity DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5480,Identity VDR,PM-VDDR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+5386,Identity DR,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2134,Sustain,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2134,Sustain,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2134,Sustain,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2134,Sustain,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2134,Sustain,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2134,Sustain,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1134,Sustain,PM-SR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1134,Sustain,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1134,Sustain,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1134,Sustain,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1134,Sustain,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1134,Sustain,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1136,Sustain,PM-SR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1136,Sustain,PM-SR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1136,Sustain,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1136,Sustain,PM-SR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1136,Sustain,PM-SR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1136,Sustain,PM-SR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2136,Sustain,PM-DR,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2136,Sustain,PM-DR,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2136,Sustain,PM-DR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2136,Sustain,PM-DR,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2136,Sustain,PM-DR,US,remote_monitoring,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2136,Sustain,PM-DR,US,other_notable,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP203V,AVEIR VR MINI,Leadless-PM,US,af_detection_therapy,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP203V,AVEIR VR MINI,Leadless-PM,US,pacing_algorithms,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+LSP203V,AVEIR VR MINI,Leadless-PM,US,capture_management,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM1283,Zenex MRI,PM-SR,US,rate_response_sensor,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+PM2283,Zenex MRI,PM-DR,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
+DM5100,Assert-IQ 4,ICM,US,hf_diagnostics,AB_BASE,,,Abbott is never auto-filled: needs an exact-model Abbott US source plus Jeff go-ahead
