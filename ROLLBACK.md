@@ -14,6 +14,19 @@ Verify: open https://cardiocrossreference.com (refresh once), check the version/
 
 ---
 
+## Latest release: v1.8.34 (UI only, data pass 125 unchanged) → previous v1.8.33 (d3978a1)
+
+```bash
+cd /workspace/crm-compare-site
+git checkout d3978a1 -- index.html data sw.js preview manifest.webmanifest HANDOFF.md ROLLBACK.md
+sed -i "s/const P='crm-root-',C=P+'/const P='crm-root-',C=P+'rb-/" sw.js
+git add -A && git commit -qm "Rollback to v1.8.33 (d3978a1)" && git push -q
+```
+Also restore the templates so a later rebuild does not re-apply the change: `cp /workspace/crm-specs/app/template_v12.pre-xg.html /workspace/crm-specs/app/template_v12.html`, `cp /workspace/crm-specs/app/template_img.pre-xg.html /workspace/crm-specs/app/template_img.html`, and set `app/VERSION` back to v1.8.33.
+v1.8.34 = cross-guide full-width Table layout, legal footer, Terms/Privacy modals, View dropdown hidden (`FEATURES.altViews=false`). No data change.
+
+---
+
 ## Latest release: v1.8.33 (UI only, data pass 125 unchanged) → previous v1.8.32 (3063435)
 
 ```bash

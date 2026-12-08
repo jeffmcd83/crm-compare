@@ -1,7 +1,7 @@
 # HANDOFF — Cardiac Rhythm Management (CRM) guide
 Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
-Latest release: **v1.8.33** (2026-12-07, UI only: Export slides hidden behind a feature flag, see below). Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
+Latest release: **v1.8.34** (2026-12-07, UI only: cross-guide full-width table layout, legal footer + Terms/Privacy modals, View dropdown hidden behind `FEATURES.altViews`, see below). Previous: v1.8.33 (Export slides hidden behind a feature flag). Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
 
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
@@ -13,10 +13,16 @@ Latest release: **v1.8.33** (2026-12-07, UI only: Export slides hidden behind a 
 Jeff: "Remove export slides option for now but keep option for me to turn back on in future".
 - **State:** `exportSlides: false`. The "Export slides" button and its "+ summary slide" checkbox are hidden on the live site and in preview. All export code (`exportSlides()`, `xLib()`, `vendor/pptxgen.bundle.js`) is kept unchanged. The button markup stays in the page with the `hidden` attribute; the CSS rule `.xg[hidden]{display:none!important}` is needed because `.xg{display:flex}` would otherwise override `hidden`. The click/checkbox handlers are only attached when the flag is true.
 - **To turn it back on:** change `const FEATURES={exportSlides:false};` to `const FEATURES={exportSlides:true};` in both templates:
-  - `/workspace/crm-specs/app/template_v12.html` line 164 (live root)
-  - `/workspace/crm-specs/app/template_img.html` line 165 (preview)
+  - `/workspace/crm-specs/app/template_v12.html` line 216 (live root)
+  - `/workspace/crm-specs/app/template_img.html` line 217 (preview)
   Then rebuild (`python3 /workspace/crm-specs/app/build_app.py --out root` and `--out preview`), bump the version, run `app/gate.sh`, commit and push. Do not edit only the built `index.html` in this repo: the next rebuild regenerates it from the templates.
-- The built copies carry the same line: `index.html` line 164 and `preview/index.html` line 165.
+- The built copies carry the same line: `index.html` line 216 and `preview/index.html` line 217 (since v1.8.34 the object is `{exportSlides:false,altViews:false}`).
+
+## Cross-guide layout + legal footer (v1.8.34, Jeff 2026-12-07)
+- **Shared block** `<!-- XG-SHARED:BEGIN v1 (2026-12-07) … XG-SHARED:END -->` is byte-identical in all five guides (CRM, EP, Coronary, Structural Heart, Endovascular). It holds: full-width layout CSS (`main` width/max-width 100%, page padding 14px, 6px at ≤700px; `body{overflow-x:hidden}`; table wrapper `.xg-tw` overflow-x auto; sticky first Attribute column; device columns min-width 240px), the legal footer ("Catalog Verified: December 2026", Terms of Use, Privacy Policy, © line, Disclaimer), and the Terms of Use / Privacy Policy `<dialog>` modals (Esc, Close button, focus returns to the link, `#terms` / `#privacy` deep links). Edit it in all five repos together (master copy: `/workspace/xguide-layout/shared/xg_shared.html`, re-inject with `/workspace/xguide-layout/reinject.py`).
+- **`FEATURES.altViews:false`** = one full-width Table view only: the View dropdown is hidden and Compact/Stacked are not reachable (old `&v=c|s` links fall back to Table); all Compact/Stacked code is kept. Flip to `true` in the source template, rebuild, release to restore the dropdown and the old phone default (Compact <600px).
+- No device data, dropdown options or filter logic changed.
+- CRM: flag in the same `FEATURES` object, `/workspace/crm-specs/app/template_v12.html` line 216 and `template_img.html` line 217 (`{exportSlides:false,altViews:false}`). Table wrapper `.wrap.xg-tw#cmp`. The existing version/pass stamp (`#ft`) and the "hidden rows" note stay above the legal block.
 
 ## Data rules
 Verified sources only, naming the exact model/catalog number; every value links to its source; blanks stay blank; conflicts are logged, never overwritten. International-only models stay blank unless verified from an official manufacturer source; third-party mirrors (e.g., silo.tips) are not acceptable (Jeff, 2026-11-18). Jeff is fine with legacy/older models having some blanks (Jeff, 2026-11-20); routines should not keep re-searching blanks on legacy models. See STANDING_DECISIONS.md.
