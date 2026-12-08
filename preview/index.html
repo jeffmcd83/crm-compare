@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CRM Compare</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="application-name" content="CRM Compare"><meta name="apple-mobile-web-app-title" content="CRM"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
 <link rel="canonical" href="https://cardiocrossreference.com/preview/"><meta property="og:url" content="https://cardiocrossreference.com/preview/">
-<link rel="preload" href="data/core.json?v=5165065b" as="fetch" crossorigin>
+<link rel="preload" href="data/core.json?v=d722cadb" as="fetch" crossorigin>
 <style>
 :root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
@@ -193,10 +193,10 @@ dialog.xg-dlg .xg-bd p{margin:10px 0}
 <p><b>Changes.</b> These terms may be updated from time to time. Continued use of the site means you accept the version posted here.</p>
 </div></dialog>
 <dialog class="xg-dlg" id="xg-privacy" aria-labelledby="xg-privacy-h"><div class="xg-hd"><h2 id="xg-privacy-h">Privacy Policy</h2><button type="button" class="xg-x" aria-label="Close Privacy Policy">Close ✕</button></div><div class="xg-bd">
-<p><b>Minimal data.</b> Cardio Cross-Reference collects only the minimal account or subscription information needed to provide access, such as an email address for login or team access.</p>
+<p><b>No accounts or personal data.</b> Cardio Cross-Reference currently has no accounts or logins and collects no personal data. If accounts or team access are added in the future, only minimal account or subscription data (such as an email address) would be collected.</p>
 <p><b>No patient data.</b> We never collect or store patient information, protected health information (PHI), or other HIPAA-regulated data. Please do not enter patient information into this site.</p>
 <p><b>No selling.</b> We do not sell personal information.</p>
-<p><b>Cookies and analytics.</b> We use only essential cookies and analytics, solely for site performance and security. Your device selections and view settings may be kept in your browser and the page address so the guide works offline; they stay on your device.</p>
+<p><b>Cookies and analytics.</b> These sites set no cookies. We use only privacy-friendly, cookie-free performance analytics (Cloudflare Web Analytics), solely for site performance and security. Your device selections and view settings may be kept in your browser and the page address so the guide works offline; they stay on your device.</p>
 <p><b>Changes.</b> This policy may be updated from time to time; the version posted here is the one in effect.</p>
 </div></dialog>
 <script id="xg-js">(function(){var last=null;function op(id){var d=document.getElementById('xg-'+id);if(!d)return;last=document.activeElement;try{if(!d.open){if(d.showModal)d.showModal();else d.setAttribute('open','')}}catch(e){d.setAttribute('open','')}var x=d.querySelector('.xg-x');if(x)x.focus()}
@@ -215,7 +215,7 @@ document.addEventListener('click',e=>{const g=document.getElementById('gd');if(g
    exportSlides: false hides the "Export slides" button and its "+ summary slide" checkbox (Jeff 2026-12-07).
    To turn Export slides back on: change false to true here, rebuild (build_app.py --out root / preview) and release. See HANDOFF.md. */
 const FEATURES={exportSlides:false,altViews:false}; // altViews:false = one full-width Table view only (Compact/Stacked hidden, code kept). Flip to true to restore the View dropdown.
-const VER='5165065b',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
+const VER='d722cadb',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
 const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const val=(r,k)=>{const v=r[k];return v==null||String(v).trim()===''||/^null$/i.test(String(v).trim())?null:String(v).trim()};
 const lab=r=>(r.brand_name||'')+' — '+r.model_number,key=r=>r.manufacturer+'|'+r.model_number;
@@ -404,7 +404,7 @@ get('data/core.json').then(d=>{D=d;
  $('#fdx').onclick=famClose;$('#fdbg').onclick=famClose;document.addEventListener('keydown',e=>{if(e.key==='Escape')famClose()});
  if(FEATURES.exportSlides){const xg=$('#xg');if(xg)xg.hidden=false;$('#xbtn').onclick=exportSlides;$('#x2').checked=localStorage.getItem('crm-x2')!=='0';$('#x2').onchange=()=>localStorage.setItem('crm-x2',$('#x2').checked?'1':'0')}
  $('#share').onclick=()=>{setHash();(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(()=>{$('#share').textContent='Copied ✓';setTimeout(()=>$('#share').textContent='Copy link',1500)},()=>prompt('Copy this link',location.href))};
- const m=D.meta;$('#ft').innerHTML=`v1.8.34 · Dataset pass ${esc(m.pass)} · ${m.gens} generators · ${m.leads} leads · ${m.progs} programmers · built ${esc(m.built)}<br>Values verified from FDA (GUDID/PMA) and OEM manual sources. A blank (—) means not verified, not absent. ⓘ = recorded source. Longevity scenarios ${m.ls_rows} rows · Recalls ${m.rc} FDA records · ${m.ad} advisories.`;
+ const m=D.meta;$('#ft').innerHTML=`v1.8.35 · Dataset pass ${esc(m.pass)} · ${m.gens} generators · ${m.leads} leads · ${m.progs} programmers · built ${esc(m.built)}<br>Values verified from FDA (GUDID/PMA) and OEM manual sources. A blank (—) means not verified, not absent. ⓘ = recorded source. Longevity scenarios ${m.ls_rows} rows · Recalls ${m.rc} FDA records · ${m.ad} advisories.`;
  $('#view').hidden=!FEATURES.altViews;view=(FEATURES.altViews&&innerWidth<600)?'compact':'table';applyView();$('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};$('#cmp').addEventListener('scroll',dotSync,{passive:true});
  const h=fromHash();if(h==='nomen'){setCat(false);tab('nom')}else if(h==='recalls'){setCat(false);tab(true)}else if(!h)setCat(false);
  window.__ready=performance.now();document.body.dataset.ready='1'}).catch(e=>{$('#bd').innerHTML=`<tr><td class="ld">Could not load data (${esc(e.message)}). Check your connection and reload.</td></tr>`});

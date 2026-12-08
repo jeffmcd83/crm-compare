@@ -51,3 +51,7 @@ The site keeps serving as-is from Cloudflare. To maintain: clone this repo, rest
 - To go live later: after written permission, copy approved thumbs from `/workspace/crm-images-private/` into `crm-specs/app/img`, remove those vendor(s) from IMG_WITHHOLD, switch the root template to template_img.html in build_app.py, run deploy_pass.sh + app/gate.sh.
 - Rollback of the template: delete app/PREVIEW_TPL (preview back to v12) and rebuild; build_app.pre-images.py / build_v11.pre-images.py are the pre-change backups.
 - Do not restore the thumbnails into this public repo or into a public backup without written permission. The weekly private backup repo `jeffmcd83/device-guides-backup` still has a Nov 20 working-tree copy under crm-specs/app/img (private, not rewritten).
+
+## 2026-12-07 — Privacy Policy wording softened (Jeff: "Yes soften.")
+- Shared block (all five guides, identical) Privacy Policy updated to be accurate today: the sites currently have no accounts or logins and collect no personal data, set no cookies, and use only privacy-friendly, cookie-free performance analytics (Cloudflare Web Analytics). Future accounts/team access would collect only minimal account/subscription data (e.g. email). Unchanged: no patient PHI/HIPAA data; does not sell personal information. Terms of Use and footer text unchanged.
+- Source of the block: `/workspace/xguide-layout/shared/xg_shared.html` → `python3 /workspace/xguide-layout/reinject.py`. Previous block backup: `/workspace/xguide-layout/shared/xg_shared.pre-softprivacy.html`.

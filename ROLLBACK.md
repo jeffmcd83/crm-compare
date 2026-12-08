@@ -14,6 +14,18 @@ Verify: open https://cardiocrossreference.com (refresh once), check the version/
 
 ---
 
+## Latest release: v1.8.35 (Privacy Policy wording softened, UI only) → previous v1.8.34 (c43deb4)
+
+```bash
+cd /workspace/crm-compare-site
+git checkout c43deb4 -- index.html data sw.js preview manifest.webmanifest HANDOFF.md ROLLBACK.md
+sed -i "s/const P='crm-root-',C=P+'/const P='crm-root-',C=P+'rb-/" sw.js
+git add -A && git commit -qm "Rollback to v1.8.34 (c43deb4)" && git push -q
+```
+Also restore the templates `/workspace/crm-specs/app/template_v12.html` and `template_img.html` from the v1.8.34 state (`git show c43deb4` has the built copies; or replace the XG-SHARED block with `/workspace/xguide-layout/shared/xg_shared.pre-softprivacy.html` via reinject.py) and set `app/VERSION` back to v1.8.34.
+
+---
+
 ## Latest release: v1.8.34 (UI only, data pass 125 unchanged) → previous v1.8.33 (d3978a1)
 
 ```bash
