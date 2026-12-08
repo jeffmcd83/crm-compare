@@ -102,3 +102,10 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - **Rollback:** see ROLLBACK.md "v1.8.36" (revert the release merge; to un-hide only, delete `.assetsignore`).
 - **Rules-engine (repo-side, not served) after this release:** `python3 -m unittest discover -s tests` → 24 pass; `python3 scripts/extract_fill.py --export-manual --dry-run` → 180 auto-N/A, 1,471 manual queue.
 - **Commits:** release `f82f148` (tag `v1.8.36`, fast-forwarded to `main`; main was `ad46f8a` before). Verified live after Workers Builds: HANDOFF.md, ROLLBACK.md, rules/crm.yaml, scripts/extract_fill.py, pipeline/data/*.csv, tests/, .gitignore, wrangler.jsonc -> 404; index, data/*.json, sw.js, manifest -> 200; footer shows v1.8.36.
+
+## 2026-12-08 — GitHub Pages shutdown recorded (Jeff: "record the GitHub Pages shutdown in the CRM and EP `HANDOFF.md` files")
+- **What happened:** GitHub Pages was disabled for `jeffmcd83/crm-compare` via `gh api -X DELETE repos/jeffmcd83/crm-compare/pages` (HTTP 204). I did not run that command; it was done outside this run. I confirmed the result on 2026-12-08: the Pages API returns 404 (no Pages site), and https://jeffmcd83.github.io/crm-compare/ and https://jeffmcd83.github.io/crm-compare/HANDOFF.md both return 404.
+- **Live domain:** https://cardiocrossreference.com is served by Cloudflare Workers static assets (200, footer v1.8.36). `/HANDOFF.md` on it returns 404 because of `.assetsignore`.
+- **Branches:** no branches were deleted. `main` and `ai/*` branches are intact in git.
+- **To re-enable:** GitHub repo → Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`. Note that this would make HANDOFF.md public again on github.io.
+- HANDOFF-only change; no site or data files touched.
