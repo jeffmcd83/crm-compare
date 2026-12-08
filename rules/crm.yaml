@@ -1,0 +1,122 @@
+# CRM rules engine config (Jeff, 2026-12-07, branch ai/add-rules-engine). Loaded with yaml.safe_load by scripts/extract_fill.py.
+# Status codes: EX = exact-model source; FP = family propagation (base -> suffix variant); NA = not applicable; RV = needs Jeff's review.
+version: 1
+status_codes:
+  EX: exact-model value; the model number must appear in doc_ref or quote
+  FP: copied from a base model to a suffix variant (review queue only; never auto-committed)
+  NA: not applicable to this device type (matrix NA is decided in Python with 0 LLM tokens)
+  RV: route to Jeff's review queue (data/review_queue.tsv)
+
+# ---- Jeff's names -> our real keys -------------------------------------------------------------
+attribute_aliases:            # Jeff's attribute name -> column(s) in crm-features-verified.csv / crm-all-verified.csv
+  af_detection_therapy: [af_detection_therapy]
+  crt_optimization: [crt_optimization]
+  multipoint_lv_pacing: [multipoint_lv_pacing]
+  atp_during_charging: [atp_during_charging]
+  svt_discrimination: [svt_discrimination]
+  hf_diagnostics: [hf_diagnostics]
+  pacing_algorithms: [pacing_algorithms]
+  rate_response_sensor: [rate_response_sensor]
+  capture_management: [capture_management]
+  dimensions_mm: [dimensions_mm]            # crm-all-verified.csv
+  volume_cc: [volume_cc]                    # crm-all-verified.csv
+  weight_g: [weight_g]                      # crm-all-verified.csv
+  header_connectors: [connector_ports]      # no column named header_connectors; connector_ports is the header/connector field
+  mri_conditions: [mri_status, field_strength_tesla]   # no column named mri_conditions; MRI status + field strength
+# Feature columns Jeff did not name (stay applicable everywhere unless listed below): lv_quadripolar, noise_oversensing_algorithms, remote_monitoring, other_notable
+device_type_aliases:          # Jeff's device_type label -> our device_category (+ condition)
+  PM-SR: {device_category: [PM-SR, Pacemaker], when: "Pacemaker rows only if chamber_configuration is Single/SR"}
+  PM-DR: {device_category: [PM-DR, Pacemaker], when: "Pacemaker rows only if chamber_configuration is Dual/DR"}
+  PM-VDDR: {device_category: [PM-VDDR]}
+  CRT-P: {device_category: [CRT-P]}
+  CRT-D: {device_category: [CRT-D]}
+  ICD-VR: {device_category: [ICD-VR], when: "non-DX: chamber_configuration is not 'Single (DX)'"}
+  ICD-VR-DX: {device_category: [ICD-VR], when: "chamber_configuration is 'Single (DX)' (Jeff's matrix names only non-DX ICD-VR)"}
+  ICD-DR: {device_category: [ICD-DR]}
+  S-ICD: {device_category: [S-ICD]}
+  EV-ICD: {device_category: [EV-ICD]}
+  Leadless-PM: {device_category: [Leadless-PM], brands: [Micra, Aveir]}
+  ICM: {device_category: [ICM], brands: [Confirm Rx, Jot Dx, Assert-IQ, LUX-Dx, BIOMONITOR], also_in_data: [Confirm (legacy), LINQ II, Reveal LINQ, Reveal XT]}
+
+feature_columns: [lv_quadripolar, hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination,
+  atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+
+# ---- applicable_matrix: each device_type -> clinically applicable attributes ----------------------
+# Pairs not listed are marked NA in Python (0 LLM tokens). Kept open per Jeff: af_detection_therapy + pacing_algorithms on PM-DR/CRT-P
+# (atrial ATP); hf_diagnostics on PM-DR/CRT-P/CRT-D/ICD-DR/ICM.
+applicable_matrix:
+  PM-SR:
+    applicable: [lv_quadripolar, af_detection_therapy, svt_discrimination, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, hf_diagnostics]
+    unless_documented: [hf_diagnostics]     # NA unless the exact model's own document states it (a later EX with the model in doc_ref/quote overrides)
+  PM-DR:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination]
+  PM-VDDR:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination]
+  CRT-P:
+    applicable: [lv_quadripolar, hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [atp_during_charging, svt_discrimination]
+    excluded_if_lv_bipolar: [multipoint_lv_pacing]    # lv_quadripolar == "No" (IS-1 / LV-1 bipolar LV port)
+  CRT-D:
+    applicable: [lv_quadripolar, hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: []
+    excluded_if_lv_bipolar: [multipoint_lv_pacing]
+  ICD-VR:
+    applicable: [lv_quadripolar, hf_diagnostics, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [af_detection_therapy, crt_optimization, multipoint_lv_pacing]
+  ICD-VR-DX:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing]   # DX has atrial sensing, so af stays open; no LV port, so CRT/MPP stay excluded (my reading of "ICD-VR (non-DX)")
+  ICD-DR:
+    applicable: [lv_quadripolar, hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: []                            # no exclusions given for ICD-DR
+  S-ICD:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing]
+  EV-ICD:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing]
+  Leadless-PM:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination]
+  ICM:
+    applicable: [lv_quadripolar, hf_diagnostics, af_detection_therapy, noise_oversensing_algorithms, remote_monitoring, other_notable]
+    excluded: [crt_optimization, multipoint_lv_pacing, atp_during_charging, svt_discrimination, pacing_algorithms, rate_response_sensor, capture_management]
+
+# ---- never_propagate: hard block on any FP copy (physical footprint differs across connector variants, e.g. CDDRA300Q vs CDDRA300T)
+never_propagate: [dimensions_mm, volume_cc, weight_g, header_connectors, mri_conditions]
+never_propagate_columns: [dimensions_mm, volume_cc, weight_g, connector_ports, mri_status, field_strength_tesla]   # resolved via attribute_aliases
+
+# ---- vendor_rules --------------------------------------------------------------------------------
+vendor_rules:
+  Abbott:
+    route_all_fills_to_review: true          # every EX/FP/NA answer from extraction -> RV (Jeff signs off)
+    fp_suffixes: [QC, Q, C, B, D, T]          # base-to-suffix propagation, e.g. CDHFA300 -> CDHFA300Q
+    fp_suffix_regex: '^CD.*\d(QC|Q|C|T|D|B)$'
+    fp_allowed_fields: [hf_diagnostics, crt_optimization, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, capture_management]   # firmware / algorithm / diagnostic only
+    fp_blocked_fields: [dimensions_mm, volume_cc, weight_g, connector_ports, mri_status, field_strength_tesla, rate_response_sensor, remote_monitoring, other_notable]   # footprint, connectors, sensor/telemetry hardware, mixed notes
+    quad_features: [lv_quadripolar, multipoint_lv_pacing]   # never propagated onto an IS-1 (bipolar LV) header
+    ref: "Jeff 2026-12-07 (new); changes Standing Decision 1 (Q/C variants never get base features) to review-queued FP"
+  Boston Scientific:
+    reject_family_rgs: ['360197-004', '360196-004', '359405-004', '359407-004']
+    tier_dependent_fields: [hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+    allow_if: "an exact-model US spec sheet names the model (doc_type spec_sheet, region US, model in doc_ref/quote)"
+    ref: "Pass101 (cover/all-tiers rule retired) + Pass102/Pass103"
+  Biotronik:
+    hold_review: [{brands: [Ilivia, Intica], field: atp_during_charging}]
+    ref: "Pass105 left ATP One Shot NULL on Ilivia/Intica (blanket 'not all functions' note); Pass122 lists it as a known dead end"
+  Medtronic:
+    value_map: [{field: rate_response_sensor, match: 'sensed patient activity', value: 'Activity sensor', status: RV}]
+    hold_review: [{brands: [Claria, Amplia, Compia, Cobalt, Crome, Percepta, Serena, Solara], field: multipoint_lv_pacing, quad_only: true}]
+    ref: "Pass124 left 'sensed patient activity' NULL (Jeff-level call); Standing Decision 5 covers Claria MRI DTMA2* MPP only - extended here per Jeff"
+
+# ---- all-supplier OUS rule (Jeff 2026-12-07, Pass125): US / dual-market devices need US sources -------
+ous_rule:
+  us_markets: [US, US (dual)]
+  ous_source_patterns: ['en[-_]GB', '\bGBR\b', 'en[-_]EU', 'en[-_]IN', '\bOUS\b', '\bPMDA\b', '\bCanada\b', 'en[-_]CA', '/int/en/', '\bOUS\s+eIFU\b', '\bINTL\b']
+  action: RV
+
+batching: {min: 25, max: 30, default: 28, line_format: 'row_id|vendor|class|model|mkt|attr|hint',
+  reply_format: 'row_id|status|value|doc_ref|quote|fp_from'}
