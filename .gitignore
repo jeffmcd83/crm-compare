@@ -1,3 +1,5 @@
 preview/img/
 img/
 *.webp
+__pycache__/
+*.pyc

@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CRM Compare</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="application-name" content="CRM Compare"><meta name="apple-mobile-web-app-title" content="CRM"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
 <link rel="canonical" href="https://cardiocrossreference.com"><meta property="og:url" content="https://cardiocrossreference.com">
-<link rel="preload" href="data/core.json?v=b742e742" as="fetch" crossorigin>
+<link rel="preload" href="data/core.json?v=90a397c2" as="fetch" crossorigin>
 <style>
 :root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
@@ -132,7 +132,7 @@ header.gh{background:var(--gh-bg2);color:var(--gh-ink);display:block;padding:0}
 body.rtab .gh-tools,body.ntab .gh-tools,body.rtab .gh-search,body.ntab .gh-search{display:none}
 </style>
 <div class="gh-top">
- <div class="gh-brand"><h1>Cardiac Rhythm Management</h1><span class="pass gh-meta">Data pass 125 · updated 2026-12-07</span></div>
+ <div class="gh-brand"><h1>Cardiac Rhythm Management</h1><span class="pass gh-meta">Data pass 125 · updated 2026-12-08</span></div>
  <div class="gh-search gs ctl"><input id="gq" placeholder="Search all models (number or brand)…" autocomplete="off" aria-label="Search all models"><div class="list" id="gl"></div></div>
  <details id="gd" class="gh-guides"><summary aria-label="All comparison guides">Guides ▾</summary><ul role="list"><li class="cur"><a href="https://cardiocrossreference.com" aria-current="page">Cardiac Rhythm Management</a></li><li><a href="https://ci.cardiocrossreference.com">Coronary Products and Accessories</a></li><li><a href="https://sh.cardiocrossreference.com">Structural Heart (TAVI/TEER)</a></li><li><a href="https://ep.cardiocrossreference.com">EP Ablation Catheter Comparison Guide</a></li><li><a href="https://evar.cardiocrossreference.com">Endovascular Grafts (EVAR/TEVAR)</a></li></ul></details>
 </div>
@@ -214,7 +214,7 @@ document.addEventListener('click',e=>{const g=document.getElementById('gd');if(g
    exportSlides: false hides the "Export slides" button and its "+ summary slide" checkbox (Jeff 2026-12-07).
    To turn Export slides back on: change false to true here, rebuild (build_app.py --out root / preview) and release. See HANDOFF.md. */
 const FEATURES={exportSlides:false,altViews:false}; // altViews:false = one full-width Table view only (Compact/Stacked hidden, code kept). Flip to true to restore the View dropdown.
-const VER='b742e742',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
+const VER='90a397c2',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
 const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const val=(r,k)=>{const v=r[k];return v==null||String(v).trim()===''||/^null$/i.test(String(v).trim())?null:String(v).trim()};
 const lab=r=>(r.brand_name||'')+' — '+r.model_number,key=r=>r.manufacturer+'|'+r.model_number;
@@ -396,7 +396,7 @@ get('data/core.json').then(d=>{D=d;
  $('#fdx').onclick=famClose;$('#fdbg').onclick=famClose;document.addEventListener('keydown',e=>{if(e.key==='Escape')famClose()});
  if(FEATURES.exportSlides){const xg=$('#xg');if(xg)xg.hidden=false;$('#xbtn').onclick=exportSlides;$('#x2').checked=localStorage.getItem('crm-x2')!=='0';$('#x2').onchange=()=>localStorage.setItem('crm-x2',$('#x2').checked?'1':'0')}
  $('#share').onclick=()=>{setHash();(navigator.clipboard?navigator.clipboard.writeText(location.href):Promise.reject()).then(()=>{$('#share').textContent='Copied ✓';setTimeout(()=>$('#share').textContent='Copy link',1500)},()=>prompt('Copy this link',location.href))};
- const m=D.meta;$('#ft').innerHTML=`v1.8.35 · Dataset pass ${esc(m.pass)} · ${m.gens} generators · ${m.leads} leads · ${m.progs} programmers · built ${esc(m.built)}<br>Values verified from FDA (GUDID/PMA) and OEM manual sources. A blank (—) means not verified, not absent. ⓘ = recorded source. Longevity scenarios ${m.ls_rows} rows · Recalls ${m.rc} FDA records · ${m.ad} advisories.`;
+ const m=D.meta;$('#ft').innerHTML=`v1.8.36 · Dataset pass ${esc(m.pass)} · ${m.gens} generators · ${m.leads} leads · ${m.progs} programmers · built ${esc(m.built)}<br>Values verified from FDA (GUDID/PMA) and OEM manual sources. A blank (—) means not verified, not absent. ⓘ = recorded source. Longevity scenarios ${m.ls_rows} rows · Recalls ${m.rc} FDA records · ${m.ad} advisories.`;
  $('#view').hidden=!FEATURES.altViews;view=(FEATURES.altViews&&innerWidth<600)?'compact':'table';applyView();$('#view').onchange=e=>{view=e.target.value;viewX=true;applyView();setHash()};$('#cmp').addEventListener('scroll',dotSync,{passive:true});
  const h=fromHash();if(h==='nomen'){setCat(false);tab('nom')}else if(h==='recalls'){setCat(false);tab(true)}else if(!h)setCat(false);
  window.__ready=performance.now();document.body.dataset.ready='1'}).catch(e=>{$('#bd').innerHTML=`<tr><td class="ld">Could not load data (${esc(e.message)}). Check your connection and reload.</td></tr>`});

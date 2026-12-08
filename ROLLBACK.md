@@ -14,7 +14,23 @@ Verify: open https://cardiocrossreference.com (refresh once), check the version/
 
 ---
 
-## Latest release: v1.8.35 (Privacy Policy wording softened, UI only) → previous v1.8.34 (c43deb4)
+## Latest release: v1.8.36 (hides internal files from the public site; UI/data unchanged) → previous v1.8.35 (ad46f8a)
+
+What changed: new `.assetsignore` (Cloudflare Workers static assets skips those files, they stay in git), `.gitignore` gets `__pycache__/` and `*.pyc`, version bumped to v1.8.36 (PWA cache id `crm-root-v1.8.36-90a397c2`, built date 2026-12-08). Data rows identical to v1.8.35 (only `meta.built` changed).
+
+```bash
+cd /workspace/crm-compare-site
+git checkout ad46f8a -- index.html data sw.js preview .assetsignore .gitignore ROLLBACK.md HANDOFF.md 2>/dev/null || git checkout ad46f8a -- index.html data sw.js preview
+git rm -q --cached .assetsignore 2>/dev/null; rm -f .assetsignore     # ONLY if you really want the internal files public again (not recommended)
+sed -i "s/const P='crm-root-',C=P+'/const P='crm-root-',C=P+'rb-/" sw.js
+git add -A && git commit -qm "Rollback to v1.8.35 (ad46f8a)" && git push -q
+```
+Safer partial rollback (keep the files hidden, only revert the UI/version): `git checkout ad46f8a -- index.html data sw.js preview`, keep `.assetsignore`, then bump the sw.js cache name as above. To undo only the hiding: delete `.assetsignore` (HANDOFF.md etc. become public again on the next deploy). Verify: https://cardiocrossreference.com/HANDOFF.md must return 404; the footer shows the version.
+Also restore `/workspace/crm-specs/app/VERSION` to the target version before the next build (`/workspace/crm-specs/app/build_app.py --out root` reads it).
+
+---
+
+## Previous release: v1.8.35 (Privacy Policy wording softened, UI only) → previous v1.8.34 (c43deb4)
 
 ```bash
 cd /workspace/crm-compare-site

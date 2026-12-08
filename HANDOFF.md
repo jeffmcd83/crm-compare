@@ -10,7 +10,7 @@ Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2
 
 - This rule wins over any older note in this file or in release scripts that allows going live without Jeff's explicit "push live" / "merge to main".
 
-Latest release: **v1.8.34** (2026-12-07, UI only: cross-guide full-width table layout, legal footer + Terms/Privacy modals, View dropdown hidden behind `FEATURES.altViews`, see below). Previous: v1.8.33 (Export slides hidden behind a feature flag). Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
+Latest release: **v1.8.36** (2026-12-08, internal files hidden from the public site, see the 2026-12-08 live-push log at the end). Earlier: **v1.8.34** (2026-12-07, UI only: cross-guide full-width table layout, legal footer + Terms/Privacy modals, View dropdown hidden behind `FEATURES.altViews`, see below). Previous: v1.8.33 (Export slides hidden behind a feature flag). Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
 
 ## How it's built
 - **Source data:** `/workspace/crm-specs/` (verified CSVs, `sources/` manuals + per-pass logs, `sources/STANDING_DECISIONS.md`, `recalls/`, `refresh/`).
@@ -74,7 +74,7 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Tests: `python3 -m unittest discover -s tests` (15 checks). Needs PyYAML.
 - Counts (2026-12-07): of the 1,651 active applicable blanks, the matrix marks 158 N/A (CRT-D MPP bipolar 59, ICD-VR AF 55, PM-SR HF 25 [soft: "unless documented"], CRT-P MPP bipolar 19) -> 1,493 in the manual work queue. On all 2,833 raw active NULL cells it would mark 937.
 - New vs earlier rules (Jeff's call): auto N/A (before, blanks stayed blank and n/a was display-only); Abbott base->suffix FP even review-queued (Standing Decision 1 said Q/C variants never get base features); Medtronic activity-sensor mapping (Pass124 left it NULL); quad MPP hold widened beyond SD5's Claria MRI DTMA2*.
-- If merged, rules/, scripts/, tests/, pipeline/ would be served publicly as static files (no confidential data in them).
+- (Superseded 2026-12-08: after the merge these files were briefly public; v1.8.36 hides them via `.assetsignore`, see the live-push log below.)
 
 ### 2026-12-08 — Jeff's decisions on the six rules-engine questions (branch `ai/add-rules-engine` only)
 1. Biotronik Ilivia/Intica ATP-during-charging hold cites **Pass 105** (not Pass 122).
@@ -92,3 +92,12 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 2. hf_diagnostics stays open (not N/A) for research on PM-VDDR, Leadless-PM, S-ICD, EV-ICD and ICD-VR-DX. Now stated explicitly in a dated comment in rules/crm.yaml, with a test.
 - Tests: 24 checks, all pass. Counts unchanged: auto N/A 180 of the 1,651 active applicable blanks; manual work queue 1,471.
 - The rules engine is pipeline tooling only. It does not change the site, the guide data or any version string (site stays v1.8.35).
+
+## 2026-12-08 — LIVE PUSH v1.8.36: internal/gap files hidden from the public site (Jeff approved with "push live")
+- **Jeff's approval (2026-12-08, his words):** "Push live the staged change hiding the internal and gap files (HANDOFF.md, the rules file, the script, and the gap-list CSV) from public access on cardiocrossreference.com (and its subdomains)."
+- **What is hidden (still in git, no longer served):** `HANDOFF.md`, `ROLLBACK.md`, `rules/` (crm.yaml), `scripts/` (extract_fill.py), `pipeline/` (manual_work_queue.csv, auto_na_rows.csv), `tests/`, `.gitignore`, `.nojekyll`, and any `*.py`, `*.sh`, `*.yaml/.yml`, `wrangler.*`, `.env*` file. NOT hidden (the UI needs them): `index.html`, `data/*.json`, `sw.js`, `manifest.webmanifest`, `favicon.svg`, `icons/`, `vendor/`, `preview/`.
+- **Mechanism:** this site is a **Cloudflare Workers static-assets** project (Workers Builds, project `crm-compare`, auto-generated config `assets.directory = "."`, no wrangler file in the repo). A root-level **`.assetsignore`** makes wrangler skip the listed paths at upload, so they return 404. Tested locally with wrangler 4.171 (`wrangler dev`, same config) before merging; Cloudflare gives no preview for branch builds on this project (they report `failure`), so verification of the real host is the post-deploy check below. Needs no Cloudflare dashboard/API access.
+- **Also done:** `.gitignore` now has `__pycache__/` and `*.pyc` (the earlier merge had nearly committed compiled files). Version bumped to **v1.8.36**, PWA cache id `crm-root-v1.8.36-90a397c2`; data rows identical to v1.8.35 (only `meta.built` changed to 2026-12-08). `ROLLBACK.md` updated (it is itself hidden now; the same text is in this repo).
+- **Not covered:** the legacy GitHub Pages copy (https://jeffmcd83.github.io/crm-compare/ and the other repos' github.io sites) is still published by GitHub from the same branches and still serves these files. It is outside cardiocrossreference.com; closing it needs a GitHub repo Settings → Pages change (unpublish) by Jeff.
+- **Rollback:** see ROLLBACK.md "v1.8.36" (revert the release merge; to un-hide only, delete `.assetsignore`).
+- **Rules-engine (repo-side, not served) after this release:** `python3 -m unittest discover -s tests` → 24 pass; `python3 scripts/extract_fill.py --export-manual --dry-run` → 180 auto-N/A, 1,471 manual queue.

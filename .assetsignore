@@ -1,0 +1,22 @@
+# Cloudflare Workers static assets: files listed here are NOT uploaded/served (they stay in git).
+# Jeff 2026-12-08 ("Push live ... hiding the internal and gap files ... from public access"). Do NOT add anything the UI fetches
+# (index.html, data/, preview/, vendor/, icons/, sw.js, manifest.webmanifest, favicon.svg).
+HANDOFF.md
+ROLLBACK.md
+rules/
+scripts/
+pipeline/
+tests/
+.gitignore
+.nojekyll
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.dev.vars*
+.env*
+__pycache__/
+*.pyc
+*.py
+*.sh
+*.yaml
+*.yml
