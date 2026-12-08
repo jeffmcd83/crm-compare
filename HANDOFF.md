@@ -1,6 +1,15 @@
 # HANDOFF — Cardiac Rhythm Management (CRM) guide
 Live: https://cardiocrossreference.com  ·  Written 2026-10-14 (domain updated 2026-12-06)
 
+## STANDING DEPLOYMENT RULE (Jeff, 2026-12-07)
+
+> STANDING DEPLOYMENT RULE (ALL 5 REPOS: crm, ep, coronary, structural, endovascular):
+> - Never push or merge changes directly to `main` (live) unless I explicitly say "push live" or "merge to main" in that turn.
+> - Always stage code, rule, and data updates on a feature branch or `/preview/` first, summarize the exact changes and row counts, and wait for my explicit go-ahead before deploying to production.
+> - Record this rule in `HANDOFF.md` across all five repositories.
+
+- This rule wins over any older note in this file or in release scripts that allows going live without Jeff's explicit "push live" / "merge to main".
+
 Latest release: **v1.8.34** (2026-12-07, UI only: cross-guide full-width table layout, legal footer + Terms/Privacy modals, View dropdown hidden behind `FEATURES.altViews`, see below). Previous: v1.8.33 (Export slides hidden behind a feature flag). Latest data pass: **125** (v1.8.32, 2026-12-07) — all-vendor OUS-source rule: 14 cells reverted (OUS sources on US/dual-market devices) and 20 re-sourced to US citations; Adapta kept. See `/workspace/crm-specs/sources/pass125/FILL_LOG.md`. Prior: pass 124 / v1.8.31 (4976db1).
 
 ## How it's built
