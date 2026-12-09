@@ -104,6 +104,12 @@ vendor_rules:
     route_all_fills_to_review: false         # Jeff 2026-12-08 (pt229u): "abbott shouldn't be a hard don't fill rule but follow other rules" - blanket Abbott->RV retired; SD1, OUS rule, exact-model EX check and all holds still apply; matrix auto-N/A unchanged
     block_all_fp: true                       # Jeff 2026-12-08 #4: Standing Decision 1 - no base-to-suffix copying; a Q/C connector variant needs a source naming that exact variant (EX)
     connector_variant_regex: '^CD.*\d(QC|Q|C|T|D|B)$'
+    q_equivalence:                           # Jeff 2026-12-08 (pt230u): the Merlin help manual's NOTE "Models with the Q suffix are functionally equivalent in all respects to the same model without the Q suffix, except for the header" may fill a Q model's FEATURE cells from its exact base (model minus trailing Q)
+      enabled: true
+      model_regex: '^CD\d{4}-\d{2}Q$'        # plain Q only: never C, QC or other suffixes (not covered by the statement)
+      source_phrase: 'functionally equivalent in all respects to the same model without the'
+      fields: [hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]
+      ref: "Jeff pt230u 2026-12-08; physical/connector/MRI fields stay never_propagate (statement excepts the header); base value must be non-blank; every other Abbott rule (OUS, exact-model naming, SD1 for C/QC/T/D/B) still applies"
     ref: "Standing Decision 1 (Abbott Q/C connector variants stay NULL unless a source lists the exact variant); Jeff 2026-12-08 #4 removed base-to-suffix FP; Jeff 2026-12-08 (pt229u) retired the blanket Abbott review"
   Boston Scientific:
     reject_family_rgs: ['360197-004', '360196-004', '359405-004', '359407-004']

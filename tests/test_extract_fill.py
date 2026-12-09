@@ -60,6 +60,30 @@ class T(unittest.TestCase):
         r = x.postcheck(g, ans('EX', 'Rate Profile Optimization; Lead Monitor', 'CONTRIB_244799 cover ADDR01/03/06 sec 11.5', 'Rate Profile Optimization; Lead Monitor'), R)
         self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'))
 
+    def test_abbott_q_equivalence_narrow(self):
+        # Jeff 2026-12-08 (pt230u): Merlin help manual NOTE -> a plain Q model may take its exact base's FEATURE values; nothing else
+        ph = 'Models with the "Q" suffix are functionally equivalent in all respects to the same model without the "Q" suffix, except for the header.'
+        doc = 'Merlin PCS Help Manual ARTEN600380541 Quadra Assura MP Technical Data NOTE: Quadra Assura MP CD3269-40, CD3269-40Q'
+        g = gap(vendor='Abbott', model='CD3269-40Q', brand='Quadra Assura MP', attr='hf_diagnostics', **{'class': 'CRT-D'})
+        r = x.postcheck(g, ans('FP', 'CorVue', doc, ph, 'CD3269-40'), R)
+        self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'))
+        # physical / connector fields never copy
+        for attr in ('dimensions_mm', 'volume_cc', 'weight_g', 'connector_ports'):
+            g2 = gap(vendor='Abbott', model='CD3269-40Q', brand='Quadra Assura MP', attr=attr, **{'class': 'CRT-D'})
+            self.assertEqual(x.postcheck(g2, ans('FP', 'v', doc, ph, 'CD3269-40'), R)['dest'], 'blocked', attr)
+        # C / QC / T / D / B and non-exact-base sources stay blocked
+        for m, base in (('CD3369-40C', 'CD3369-40'), ('CD3369-40QC', 'CD3369-40'), ('CD3369-40QC', 'CD3369-40C'), ('CDHFA300T', 'CDHFA300Q')):
+            g3 = gap(vendor='Abbott', model=m, brand='Quadra Assura MP', attr='hf_diagnostics', **{'class': 'CRT-D'})
+            self.assertEqual(x.postcheck(g3, ans('FP', 'CorVue', doc + ', ' + m + ', ' + base, ph, base), R)['dest'], 'blocked', m + base)
+        self.assertEqual(x.postcheck(g, ans('FP', 'CorVue', doc, ph, 'CD3265-40'), R)['dest'], 'blocked')     # wrong sibling
+        self.assertEqual(x.postcheck(g, ans('FP', 'CorVue', doc, 'same family', 'CD3269-40'), R)['dest'], 'blocked')  # statement not quoted
+        # other vendors unaffected
+        g4 = gap(vendor='Medtronic', model='DTPA2D1', brand='x', attr='hf_diagnostics')
+        self.assertNotEqual(x.postcheck(g4, ans('FP', 'v', 'DTPA2D1', ph, 'DTPA2D'), R)['dest'], 'accepted')
+        # OUS source on a US Q model still goes to review
+        r = x.postcheck(g, ans('FP', 'CorVue', 'abbott.com/en-gb ' + doc, ph, 'CD3269-40'), R)
+        self.assertEqual(r['status'], 'RV')
+
     def test_abbott_fp_limits(self):
         g = gap(vendor='Abbott', model='CDHFA300Q', brand='Gallant HF', category='CRT-D', attr='multipoint_lv_pacing', lv_quad='No', **{'class': 'CRT-D'})
         self.assertEqual(x.postcheck(g, ans('FP', 'MultiPoint', 'm', 'q', 'CDHFA300'), R)['dest'], 'blocked')  # quad feature onto IS-1

@@ -195,6 +195,21 @@ def model_named(model, *texts):
     return any(nm and (nm in norm(t) or nm in norm(expand_slash(t))) for t in texts)
 
 
+def q_equivalent_ok(qe, gap, ans, rules):
+    """Narrow Abbott Q-suffix equivalence (Jeff 2026-12-08, pt230u). True only when ALL hold: model is a plain '...Q' model (regex; never C / QC / other
+    suffixes), the copy source is exactly the same model number without the trailing Q, the field is a feature field (never_propagate fields are
+    blocked before this is called), and the doc/quote carries the manual's own statement and names both the Q model and its base model."""
+    model, attr = gap['model'], gap['attr']
+    doc, quote, fpf = ans.get('doc_ref', ''), ans.get('quote', ''), ans.get('fp_from', '')
+    if attr not in qe.get('fields', []) or attr in rules['never_propagate_columns']:
+        return False
+    if not re.match(qe['model_regex'], model) or norm(fpf) != norm(model[:-1]):
+        return False
+    if norm(qe['source_phrase']) not in norm(doc + ' ' + quote):
+        return False
+    return model_named(model, doc, quote) and model_named(model[:-1], doc, quote)
+
+
 def postcheck(gap, ans, rules):
     """Return dict(status, value, dest, reasons). dest: accepted | review | blocked."""
     VR = rules['vendor_rules']
@@ -211,7 +226,11 @@ def postcheck(gap, ans, rules):
     if st == 'FP':
         if attr in rules['never_propagate_columns']:
             return blk(f'FP blocked: {attr} is never_propagate (physical footprint / connector / MRI)')
-        if vendor == 'Abbott' and VR['Abbott'].get('block_all_fp'):
+        qe = VR['Abbott'].get('q_equivalence') if vendor == 'Abbott' else None
+        if qe and qe.get('enabled') and q_equivalent_ok(qe, gap, ans, rules):
+            why.append(f"Abbott Q-equivalence (Jeff 2026-12-08 pt230u): manual states Q models are functionally equivalent in all respects to the model without Q except the header; value copied from {fpf}")
+            st = 'EX'
+        elif vendor == 'Abbott' and VR['Abbott'].get('block_all_fp'):
             return blk(f'FP blocked: Abbott - Standing Decision 1, no base-to-suffix copying (from {fpf or "?"}); the variant needs a source naming that exact variant')
         else:
             why.append('FP for a non-Abbott vendor: review only (Pass91/Pass102: no sibling copying)')
