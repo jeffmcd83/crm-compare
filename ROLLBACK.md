@@ -14,7 +14,21 @@ Verify: open https://cardiocrossreference.com (refresh once), check the version/
 
 ---
 
-## Latest release: v1.8.36 (hides internal files from the public site; UI/data unchanged) → previous v1.8.35 (ad46f8a)
+## Latest release: v1.8.37 (LIVE 2026-12-08, Jeff "push live"; Pass 126 gap fill: +259 cells, Abbott blanket review retired) → rollback target v1.8.36 = `0d6ff1a`
+
+What changed: 259 blank feature cells filled (Medtronic 20, Boston Scientific 8, Abbott 231), data/core.json + index.html + sw.js + preview rebuilt; PWA cache id `crm-root-v1.8.37-7aba6b26`. Tag `v1.8.37` = `847d4d3`. No UI change.
+
+```bash
+cd /workspace/crm-compare-site
+git checkout 0d6ff1a -- index.html data sw.js preview
+sed -i "s/const P='crm-root-',C=P+'/const P='crm-root-',C=P+'rb-/" sw.js   # (or the C="crm-root-..." form) new cache name so phones refresh
+git add -A && git commit -qm "Rollback to v1.8.36 (0d6ff1a)" && git push -q
+```
+Also restore `/workspace/crm-specs/app/VERSION` to v1.8.36 and the `*.pre-pass126.csv` backups (crm-features-verified, crm-all-verified, crm-longevity-scenarios) before the next build. Rules/scripts/pipeline files are not public and need no rollback.
+
+---
+
+## Previous release: v1.8.36 (hides internal files from the public site; UI/data unchanged) → previous v1.8.35 (ad46f8a)
 
 What changed: new `.assetsignore` (Cloudflare Workers static assets skips those files, they stay in git), `.gitignore` gets `__pycache__/` and `*.pyc`, version bumped to v1.8.36 (PWA cache id `crm-root-v1.8.36-90a397c2`, built date 2026-12-08). Data rows identical to v1.8.35 (only `meta.built` changed).
 
