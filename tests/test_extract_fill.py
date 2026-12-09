@@ -35,11 +35,30 @@ class T(unittest.TestCase):
         r = x.postcheck(gap(), ans('EX', 'OptiVol', 'DTPA2D1 manual p.12', 'OptiVol 2.0'), R)
         self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'))
 
-    def test_abbott_always_rv(self):
-        g = gap(vendor='Abbott', model='CDVRA500Q', brand='Gallant', attr='hf_diagnostics')
-        for a in (ans('EX', 'CorVue', 'CDVRA500Q US manual', 'CDVRA500Q CorVue'), ans('NA', '', 'CDVRA500Q', 'CDVRA500Q has none')):
-            r = x.postcheck(g, a, R)
-            self.assertEqual((r['status'], r['dest']), ('RV', 'review'), a)
+    def test_abbott_follows_standard_rules(self):
+        # Jeff 2026-12-08 (pt229u): no blanket Abbott->RV; exact-model EX/NA accepted, everything else as for other vendors
+        self.assertFalse(R['vendor_rules']['Abbott'].get('route_all_fills_to_review'))
+        g = gap(vendor='Abbott', model='CDDRA500Q', brand='Gallant DR ICD', attr='hf_diagnostics', **{'class': 'ICD-DR'})
+        r = x.postcheck(g, ans('EX', 'CorVue', 'Abbott US Merlin help 60064014 Table 79', 'Gallant DR CDDRA500Q CorVue'), R)
+        self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'))
+        r = x.postcheck(g, ans('NA', '', 'CDDRA500Q US manual', 'CDDRA500Q has none'), R)
+        self.assertEqual((r['status'], r['dest']), ('NA', 'accepted'))
+        r = x.postcheck(g, ans('EX', 'CorVue', 'Gallant family brochure', 'Gallant CorVue'), R)   # no exact model -> RV
+        self.assertEqual(r['status'], 'RV')
+        r = x.postcheck(g, ans('EX', 'CorVue', 'CDDRA500 US manual', 'CDDRA500 CorVue'), R)       # base model only does not name CDDRA500Q
+        self.assertEqual(r['status'], 'RV')
+        r = x.postcheck(g, ans('EX', 'CorVue', 'abbott.com/en-gb CDDRA500Q', 'CDDRA500Q CorVue'), R)  # OUS source on a US device
+        self.assertEqual(r['status'], 'RV')
+
+    def test_slash_cover_names_each_model(self):
+        # Jeff 2026-12-08 (pt229u): a cover listing 'ADDR01/03/06' names ADDR01, ADDR03 and ADDR06
+        for m in ('ADDR01', 'ADDR03', 'ADDR06'):
+            self.assertTrue(x.model_named(m, 'CONTRIB_244799 cover: ADAPTA ADDR01/03/06, ADDRS1/L1'), m)
+        self.assertFalse(x.model_named('ADDR05', 'ADAPTA ADDR01/03/06'))
+        self.assertFalse(x.model_named('ADSR03', 'ADAPTA ADDR01/03/06'))
+        g = gap(vendor='Medtronic', model='ADDR03', brand='Adapta', attr='other_notable', **{'class': 'PM-DR'})
+        r = x.postcheck(g, ans('EX', 'Rate Profile Optimization; Lead Monitor', 'CONTRIB_244799 cover ADDR01/03/06 sec 11.5', 'Rate Profile Optimization; Lead Monitor'), R)
+        self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'))
 
     def test_abbott_fp_limits(self):
         g = gap(vendor='Abbott', model='CDHFA300Q', brand='Gallant HF', category='CRT-D', attr='multipoint_lv_pacing', lv_quad='No', **{'class': 'CRT-D'})
@@ -135,8 +154,8 @@ class T(unittest.TestCase):
             g = gap(vendor='Abbott', model='CDDRA300Q', brand='Entrant DR ICD', attr=attr, **{'class': 'ICD-DR'})
             self.assertEqual(x.postcheck(g, ans('FP', 'v', 'CDDRA300 manual', 'q', 'CDDRA300'), R)['dest'], 'blocked', attr)
         g = gap(vendor='Abbott', model='CDDRA300Q', brand='Entrant DR ICD', attr='hf_diagnostics', **{'class': 'ICD-DR'})
-        r = x.postcheck(g, ans('EX', 'CorVue', 'CDDRA300Q US manual', 'CDDRA300Q CorVue'), R)   # exact-variant source -> RV (Abbott review)
-        self.assertEqual((r['status'], r['dest']), ('RV', 'review'))
+        r = x.postcheck(g, ans('EX', 'CorVue', 'CDDRA300Q US manual', 'CDDRA300Q CorVue'), R)   # exact-variant source -> EX (blanket Abbott review retired pt229u)
+        self.assertEqual((r['status'], r['dest']), ('EX', 'accepted'))
         for c in ('dimensions_mm', 'volume_cc', 'weight_g', 'header_connectors'):
             self.assertIn(c, R['never_propagate'])
 

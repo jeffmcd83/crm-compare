@@ -101,10 +101,10 @@ soft_na_documented:
 # ---- vendor_rules --------------------------------------------------------------------------------
 vendor_rules:
   Abbott:
-    route_all_fills_to_review: true          # every EX/NA answer from extraction -> RV (Jeff signs off); matrix auto-N/A rows stay auto-N/A (Jeff 2026-12-08 #5)
+    route_all_fills_to_review: false         # Jeff 2026-12-08 (pt229u): "abbott shouldn't be a hard don't fill rule but follow other rules" - blanket Abbott->RV retired; SD1, OUS rule, exact-model EX check and all holds still apply; matrix auto-N/A unchanged
     block_all_fp: true                       # Jeff 2026-12-08 #4: Standing Decision 1 - no base-to-suffix copying; a Q/C connector variant needs a source naming that exact variant (EX)
     connector_variant_regex: '^CD.*\d(QC|Q|C|T|D|B)$'
-    ref: "Standing Decision 1 (Abbott Q/C connector variants stay NULL unless a source lists the exact variant); Jeff 2026-12-08 #4 removed base-to-suffix FP"
+    ref: "Standing Decision 1 (Abbott Q/C connector variants stay NULL unless a source lists the exact variant); Jeff 2026-12-08 #4 removed base-to-suffix FP; Jeff 2026-12-08 (pt229u) retired the blanket Abbott review"
   Boston Scientific:
     reject_family_rgs: ['360197-004', '360196-004', '359405-004', '359407-004']
     tier_dependent_fields: [hf_diagnostics, crt_optimization, multipoint_lv_pacing, af_detection_therapy, svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management, remote_monitoring, other_notable]

@@ -179,9 +179,20 @@ def norm(s):
     return re.sub(r'[\s\-_/]', '', (s or '').upper())
 
 
+SLASH_RE = re.compile(r'\b([A-Z]{2,}[A-Z0-9-]*?)(\d{2})((?:/\d{2})+)\b')
+
+
+def expand_slash(text):
+    """Cover shorthand like 'ADDR01/03/06' names each model: ADDR01, ADDR03, ADDR06 (Jeff 2026-12-08, pt229u)."""
+    def rep(m):
+        stem, first, rest = m.group(1), m.group(2), m.group(3)
+        return ' '.join(stem + x for x in [first] + rest.strip('/').split('/'))
+    return SLASH_RE.sub(rep, (text or '').upper())
+
+
 def model_named(model, *texts):
     nm = norm(model)
-    return any(nm and nm in norm(t) for t in texts)
+    return any(nm and (nm in norm(t) or nm in norm(expand_slash(t))) for t in texts)
 
 
 def postcheck(gap, ans, rules):
@@ -240,8 +251,8 @@ def postcheck(gap, ans, rules):
     snd = rules.get('soft_na_documented', {})
     if is_na and soft and val and st in snd.get('statuses', []) and (not snd.get('require_model_named') or model_named(model, doc, quote)):
         why.append(f"matrix N/A ({gap['class']} {attr}, unless documented) but an exact-model source documents it -> {snd.get('result', 'RV')}"); st = snd.get('result', 'RV')
-    # Abbott: every new fill goes to Jeff
-    if vendor == 'Abbott' and VR['Abbott']['route_all_fills_to_review'] and st in ('EX', 'NA', 'FP'):
+    # Abbott blanket review: retired Jeff 2026-12-08 (pt229u) - flag optional, default off; Abbott follows the standard rules
+    if vendor == 'Abbott' and VR['Abbott'].get('route_all_fills_to_review') and st in ('EX', 'NA', 'FP'):
         why.append(f'Abbott: all fills to review ({st} -> RV)'); st = 'RV'
     dest = 'accepted' if st in ('EX', 'NA') else 'review'
     return {'status': st, 'value': val, 'dest': dest, 'reasons': why}
