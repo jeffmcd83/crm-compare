@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CRM Compare</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="application-name" content="CRM Compare"><meta name="apple-mobile-web-app-title" content="CRM"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#111827"><meta name="color-scheme" content="light">
 <link rel="canonical" href="https://cardiocrossreference.com/preview/"><meta property="og:url" content="https://cardiocrossreference.com/preview/">
-<link rel="preload" href="data/core.json?v=a113b7f3" as="fetch" crossorigin>
+<link rel="preload" href="data/core.json?v=fcc59f78" as="fetch" crossorigin>
 <style>
 :root{--bg:#f5f7fa;--card:#fff;--ink:#1d2433;--mut:#9aa3b2;--line:#e3e7ee;--acc:#2563eb;--diff:#fff6db}
 *{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
@@ -215,7 +215,7 @@ document.addEventListener('click',e=>{const g=document.getElementById('gd');if(g
    exportSlides: false hides the "Export slides" button and its "+ summary slide" checkbox (Jeff 2026-12-07).
    To turn Export slides back on: change false to true here, rebuild (build_app.py --out root / preview) and release. See HANDOFF.md. */
 const FEATURES={exportSlides:false,altViews:false}; // altViews:false = one full-width Table view only (Compact/Stacked hidden, code kept). Flip to true to restore the View dropdown.
-const VER='a113b7f3',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
+const VER='fcc59f78',V=['Medtronic','Abbott','Boston Scientific','Biotronik'];let D=null,LS={},LST=null,RCD=null,sel=[null,null,null,null],qf=[{},{},{},{}];
 const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const val=(r,k)=>{const v=r[k];return v==null||String(v).trim()===''||/^null$/i.test(String(v).trim())?null:String(v).trim()};
 const lab=r=>(r.brand_name||'')+' — '+r.model_number,key=r=>r.manufacturer+'|'+r.model_number;
