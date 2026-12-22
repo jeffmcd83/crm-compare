@@ -137,3 +137,10 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Other 30 new docs gave no fills (BSC INTUA/INVIVE PTM is a PTM with "may not apply to all models" and no feature-by-model table; MRI-Ready B/C revisions only change MRI wording; OUS Verity manual cannot fill US Verity rows; Medtronic docs have no per-model features). 44 Medtronic rate_response_sensor rows untouched.
 - Queue 1,194 -> 1,181; fill rate 66.0% -> 66.3% (3,034 of 4,578); Abbott 55.6% -> 56.4% (832 of 1,474). Rules unchanged. 26 tests OK, gate PASSED. Cache `crm-root-v1.8.39-28683660`.
 - Go live only on Jeff's explicit "push live": fast-forward `ai/fill-pass-128` into main (includes Pass 126 phase 2, Pass 127 and Pass 128), tag v1.8.39. Rollback target = live v1.8.37 (`847d4d3`; docs commit `8ff8541`).
+
+## 2026-12-21 — STAGED on ai/fill-pass-129 (proposed v1.8.40, NOT live): Pass 129 gap fill (Drive 2026-12-20 sync)
+- 14 new CRM Drive PDFs indexed into /workspace/cardio-sources/crm/ (docs indexed: 1245).
+- 6 cells filled on Abbott CDHFA600Q (Neutrino NxT HF CRT-D, Active OUS): svt_discrimination, atp_during_charging, noise_oversensing_algorithms, pacing_algorithms, rate_response_sensor, capture_management. Source: Abbott official OUS spec sheet MAT-2204444 v1.0 (abbott_neutrino-nxt-cdhfa600q_spec-sheet_MAT-2204444-v1.0_OUS.pdf). Rules engine post-check: 6/6 EX accepted, 0 review, 0 blocked.
+- Remaining 13 new CRM PDFs yielded 0 new fills (BSC PTM/RGs carry "Some model numbers may contain fewer features" caveat with no feature-by-model table; HeartLogic PTG models already filled; Aveir accessory/PSA/clinical docs have no open-gap model feature specs).
+- Queue 1,181 -> 1,175; fill rate 66.3% -> 66.4% (3,040 of 4,578); Abbott 56.4% -> 56.9% (838 of 1,474). Details: pipeline/data/pass129_FILL_LOG.md.
+- Go live only on Jeff's explicit "push live" / "merge to main": fast-forward ai/fill-pass-129 into main, tag v1.8.40. Rollback target = v1.8.39 (5200475).
