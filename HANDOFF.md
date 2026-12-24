@@ -144,3 +144,9 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Remaining 13 new CRM PDFs yielded 0 new fills (BSC PTM/RGs carry "Some model numbers may contain fewer features" caveat with no feature-by-model table; HeartLogic PTG models already filled; Aveir accessory/PSA/clinical docs have no open-gap model feature specs).
 - Queue 1,181 -> 1,175; fill rate 66.3% -> 66.4% (3,040 of 4,578); Abbott 56.4% -> 56.9% (838 of 1,474). Details: pipeline/data/pass129_FILL_LOG.md.
 - Go live only on Jeff's explicit "push live" / "merge to main": fast-forward ai/fill-pass-129 into main, tag v1.8.40. Rollback target = v1.8.39 (5200475).
+
+## 2026-12-23: STAGED on ai/fill-pass-130 (proposed v1.8.41, NOT live): Pass 130 AVEIR hysteresis pacing_algorithms
+- 3 cells filled on Abbott AVEIR LSP201A, LSP112V, LSP202V: pacing_algorithms = "Rate Hysteresis". Source: FDA PMA P150035S003D (US) Aveir Help Manual Table 21 (RA LP, Model LSP201A; PDF p.207) and Table 22 (RV LP, Models LSP112V, LSP202V; PDF p.208), Hysteresis Rate Delta / Search Interval / Cycle Count. Jeff approved 2026-12-23 (t265u), overturning the Pass96 ruling for these 3 cells only.
+- Earlier in Pass 130, rejected: 7 Adapta remote_monitoring (CareLink Express Mobile is in-clinic interrogation), 3 AVEIR capture_management (manual Capture Test only), 3 AVEIR af_detection_therapy (no exact-model statement).
+- Queue 1,175 -> 1,172; fill rate 66.4% -> 66.5% (3,043 of 4,578); Abbott 56.9% -> 57.1% (841 of 1,474). Header "Data pass 130". 26 tests OK, gate PASSED.
+- Details: pipeline/data/pass130_FILL_LOG.md. Go live only on Jeff's explicit "push live" / "merge to main": fast-forward ai/fill-pass-130 into main, tag v1.8.41. Rollback target = v1.8.40 (91d4997).
