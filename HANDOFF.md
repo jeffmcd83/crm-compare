@@ -150,3 +150,9 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Earlier in Pass 130, rejected: 7 Adapta remote_monitoring (CareLink Express Mobile is in-clinic interrogation), 3 AVEIR capture_management (manual Capture Test only), 3 AVEIR af_detection_therapy (no exact-model statement).
 - Queue 1,175 -> 1,172; fill rate 66.4% -> 66.5% (3,043 of 4,578); Abbott 56.9% -> 57.1% (841 of 1,474). Header "Data pass 130". 26 tests OK, gate PASSED.
 - Details: pipeline/data/pass130_FILL_LOG.md. Go live only on Jeff's explicit "push live" / "merge to main": fast-forward ai/fill-pass-130 into main, tag v1.8.41. Rollback target = v1.8.40 (91d4997).
+
+## 2026-12-25: Pass 132 (proposed v1.8.42): Biotronik 429561 multipoint_lv_pacing = N/A
+- 1 cell: Biotronik Rivacor 5 HF-T QP DF4 IS4 ProMRI 429561 multipoint_lv_pacing NULL -> N/A (MultiPole Pacing not supported). Source: Biotronik US Rivacor ProMRI Family Technical Manual M4217-F 03/26, §7.9.7 p.137 "MultiPole Pacing (MPP) for HF-T QP Only (Not applicable in Rivacor 5)". Jeff approved recording unsupported features as N/A (2026-12-25, t279u) and said "Push live whatever our convention is" (t280u).
+- 429571 (Rivacor 3) multipoint_lv_pacing stays NULL (Rivacor 3 not named).
+- Queue 1,172 -> 1,171; fill rate 66.5% (3,044 of 4,578); Biotronik 87.7%. 26 tests OK, gate PASSED. Details: pipeline/data/pass132_FILL_LOG.md.
+- Rollback target = v1.8.41 (49b49be).
