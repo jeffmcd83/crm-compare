@@ -157,9 +157,9 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Queue 1,172 -> 1,171; fill rate 66.5% (3,044 of 4,578); Biotronik 87.7%. 26 tests OK, gate PASSED. Details: pipeline/data/pass132_FILL_LOG.md.
 - Rollback target = v1.8.41 (49b49be).
 
-## 2026-12-25: Pass 133 (proposed v1.8.43): 7 Biotronik fills — STAGED on pass-133-biotronik-fills, NOT live
+## 2026-12-25: Pass 133 (v1.8.43): 7 Biotronik fills — approved live by Jeff (t285u)
 - BIOMONITOR III 436066, IIIm 450218, IV 471155 hf_diagnostics NULL -> HRV (US manuals M4220-C p.32, M4224-B p.36, M4235-C p.36: "Heart rate variability is calculated using SDANN.").
 - BIOMONITOR III 436066, IIIm 450218 other_notable NULL -> Asystole detection (M4220-C / M4224-B Ch.2 Indications p.3).
-- Amvia Sky HF-T QP 460158, Amvia Edge HF-T QP 460162 multipoint_lv_pacing NULL -> N/A (M4245-A 02/26: single LV pacing polarity, 20 QP vectors, no MPP text). Caveat: manual does not explicitly say MPP is not applicable.
+- Amvia Sky HF-T QP 460158, Amvia Edge HF-T QP 460162 multipoint_lv_pacing NULL -> Single-pole LV pacing only (M4245-A 02/26: single LV pacing polarity, 20 QP vectors, no MPP text). Staged as N/A; changed to "Single-pole LV pacing only" per Jeff t285u.
 - Queue 1,171 -> 1,164; fill rate 66.5% -> 66.6%; Biotronik 87.7% -> 88.5%. 26 tests OK, gate PASSED. Details: pipeline/data/pass133_FILL_LOG.md.
-- Go live only on Jeff's explicit "push live" / "merge to main". Rollback target = v1.8.42 (09d2b8b).
+- Rollback target = v1.8.42 (09d2b8b).
