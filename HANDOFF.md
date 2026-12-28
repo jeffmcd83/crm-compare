@@ -164,10 +164,10 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Queue 1,171 -> 1,164; fill rate 66.5% -> 66.6%; Biotronik 87.7% -> 88.5%. 26 tests OK, gate PASSED. Details: pipeline/data/pass133_FILL_LOG.md.
 - Rollback target = v1.8.42 (09d2b8b).
 
-## 2026-12-28: Pass 134 (proposed v1.8.44): 19 Gemini-review fills — STAGED on pass-134-gemini-fills, NOT live
+## 2026-12-28: Pass 134 (v1.8.44): 19 Gemini-review fills — approved live by Jeff (t301u "Push live")
 - multipoint_lv_pacing NULL -> Multiple Point Pacing (MPP): Cobalt XT DTPA2Q1 (M046402C001A p.12), DTPA2QQ (M046396C001A p.12); Cobalt DTPB2QQ (M046412C001A p.12), DTPB2Q1 (M046413C001A p.12; cover says "Investigational device"); Crome DTPC2Q1 (M046419C001A p.12), DTPC2QQ (M046418C001A p.12); Percepta W4TR01 (M985588A001B p.8); Serena W4TR02 (M985592A001B p.8). Solara W4TR03 not filled.
 - remote_monitoring NULL -> MyCareLink; CareLink: Adapta ADDR01, ADDR03, ADDR06, ADSR01, ADSR03, ADSR06, ADVDD01 (FDA review memo P090013S107M p.1 model list, p.2 MyCareLink description).
 - af_detection_therapy NULL -> Auto Mode Switch (AMS): Entrant CDDRA300T (MAT-2400589 v3.0), CDHFA300B (MAT-2408762 v3.0), CDHFA300D (MAT-2408767 v4.0), CDHFA300Q (MAT-2511911 v1.0). CDDRA300Q and CDHFA300T not filled.
-- Jeff t299u "I kike them all actually", then t300u "Live". Staged only: "Live" is not the standing-rule "push live" / "merge to main".
+- Jeff t299u "I kike them all actually", then t300u "Live" (staged only). Jeff t301u "Push live" approved the live release.
 - Queue 1,164 -> 1,145; fill rate 66.6% -> 67.1%; Medtronic 78.6% -> 80.6%; Abbott 57.1% -> 57.3%. 26 tests OK, gate PASSED. Details: pipeline/data/pass134_FILL_LOG.md.
-- Go live only on Jeff's explicit "push live" / "merge to main". Rollback target = v1.8.43 (43c0990).
+- Released live 2026-12-28 on Jeff t301u "Push live". Rollback target = v1.8.43 (43c0990).
