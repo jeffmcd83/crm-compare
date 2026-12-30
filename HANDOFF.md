@@ -172,7 +172,7 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - Queue 1,164 -> 1,145; fill rate 66.6% -> 67.1%; Medtronic 78.6% -> 80.6%; Abbott 57.1% -> 57.3%. 26 tests OK, gate PASSED. Details: pipeline/data/pass134_FILL_LOG.md.
 - Released live 2026-12-28 on Jeff t301u "Push live". Rollback target = v1.8.43 (43c0990).
 
-## 2026-12-29: Pass 135 (proposed v1.8.45): 6 Abbott Entrant CDHFA300T fills — STAGED on pass-135-entrant-cdhfa300t, NOT live
+## 2026-12-29: Pass 135 (proposed v1.8.45): 6 Abbott Entrant CDHFA300T fills — approved live by Jeff (t303u "Sure push live")
 - CDHFA300T f_af_detection_therapy NULL -> Auto Mode Switch (AMS) (Abbott US spec sheet MAT-2400612 v2.0, p.3).
 - CDHFA300T f_svt_discrimination NULL -> AV Rate Branch; Chamber Onset; Sudden Onset; Interval Stability; AV Association; Morphology Discrimination (Far Field MD or Original MD) (Abbott US spec sheet MAT-2400612 v2.0, p.2).
 - CDHFA300T f_atp_during_charging NULL -> ATP While Charging; ATP Prior to Charging (Abbott US spec sheet MAT-2400612 v2.0, p.3).
@@ -181,4 +181,4 @@ Jeff's request: deterministic rules before any LLM call. Staged on this branch p
 - CDHFA300T f_capture_management NULL -> ACap Confirm; RVCap Confirm; LVCap Confirm (Abbott US spec sheet MAT-2400612 v2.0, p.3).
 - Jeff t302u "Yes" approved staging.
 - Queue 1,145 -> 1,139; fill rate 67.1% -> 67.2%; Abbott 57.3% -> 57.7%. 26 tests OK, test_v11 ERRORS [] / mismatches 0, gate PASSED. Details: pipeline/data/pass135_FILL_LOG.md.
-- Go live only on Jeff's explicit "push live" / "merge to main". Rollback target = v1.8.44 (4e233d4).
+- Released live 2026-12-29 on Jeff t303u. Rollback target = v1.8.44 (4e233d4).
